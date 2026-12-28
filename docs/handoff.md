@@ -4,7 +4,7 @@ This is the current handoff for an agent with no conversation context. It descri
 
 The repository's original goal and first principles govern every current decision: **static JSON + single-file HTML for human browsing, comparison, and manual tag selection**. Do not add production, scanning, or review workflows merely for completeness.
 
-执行依据：`Anima-Style-Library-第一性原理审计报告-20261227.md`（方案 B，仓库外）。本次重构前备份原件已随 2026-12-28 整理移出（旧历史已重写覆盖）。
+执行依据：`Anima-Style-Library_第一性原理复审与演进方案_20261228.md` 与 `Anima复审_四点回应与修订_20261228.md`（方案 B，存于仓库外工作区根目录）。本次重构前备份原件已随 2026-12-28 整理移出（旧历史已重写覆盖）。
 
 ## Current baseline
 
@@ -13,15 +13,15 @@ Project root: 仓库根目录（clone 后任意本地路径；沙箱内为 `/hom
 - Authority: `artists.json` (schema **v0.4**); HTML、维度覆盖文档与 manifest 由其派生。
 - Current snapshot: 726 core units (624 artist = 238 curated + 378 head-batch + 8 theta-gate补入，102 style)，897 archived deferred（893 原候选剩余 + 4 位零图画师；26 位原候选已达头部定义晋升，见下），2466 artist sample-image URLs，`images_pending` 为 0；118 位画师条目指纹留空（110 位 T2 粗收尾 + 8 位 theta-gate 补入，详细指纹停产后的预期终态），渲染为 `（暂无描述）`；指纹分布 F0 118 / F1 233 / F2 273（画师）。
 - Master SHA-256 见 `manifest.json`（约 666KB，原 v0.3 为 463,173）。
-- HTML SHA-256 见 `manifest.json`（541KB 级，原 405KB）。
+- HTML SHA-256 见 `manifest.json`（约 557KB，原 405KB）。
 - Layers: artist（画师骨架）624、氛围软注入（T5）32、IP 硬覆写（T6）54、媒介滤镜（T7）16（`prompt_layer` 为唯一分类主轴，校验器强制每种 type 的合法取值；界面显示名去 T 编号，数据值不变）。
 - IPs: `ip_registry` 92 条（id/display/zh/en），170 单元以 `ip_id` 引用；原五列 ip_* 已删。
-- Browser: `anima_style_library.html`（模板 `scripts/template.html`）。默认全量 726 显示，按提示层分组；提示层、画法/氛围与头部轻标注（顶流/百搭/IP主美）筛选（题材筛选行已摘除，subject 数据保留、卡片徽章照常），状态同步 URL（含画法/氛围），按 `/` 聚焦搜索。一键复制 tag 默认保留 `\\(`/`\\)` 转义（本地生图权重语法），筛选栏可关开关脱转义；层筛选下另有堆叠规则提示（氛围软注入与 IP 硬覆写互斥、媒介滤镜最多 2 个）。搜索为分词模糊匹配：归一化（小写、`_`/`@`/括号/转义等价）后多词空格分开、每词须命中同一单元，字段含 tag/中文名/别名/IP/维度值/层级（含 T5/T6/T7 代码）/头部标记/tier/指纹/usage_notes，≥3 字词另允许在 tag·中文名·IP 紧凑串中按序缺字子序列命中（如「明日舟」→明日方舟；基准见 `tests/test_library.py`）。
+- Browser: `anima_style_library.html`（模板 `scripts/template.html`）。默认全量 726 显示，按提示层分组；提示层、画法/氛围与头部轻标注（顶流/百搭/IP主美）筛选（题材筛选行已摘除，subject 数据保留、卡片徽章照常），状态同步 URL（含画法/氛围），按 `/` 聚焦搜索。一键复制 tag 默认保留 `\\(`/`\\)` 转义（本地生图权重语法），筛选栏可关开关脱转义；层筛选下另有堆叠规则提示（氛围软注入与 IP 硬覆写互斥、媒介滤镜最多 2 个）。页面支持浅/深双主题：默认跟随系统，页眉按钮可手动三态切换（跟随系统→浅色→深色）并以 `localStorage` 记住；筛选面板可收起（桌面默认展开、窄屏默认收起、带活动筛选的深链自动展开，收起时筛选钮徽章显示活动数），锚点滚动偏移按顶栏实高动态适配。搜索为分词模糊匹配：归一化（小写、`_`/`@`/括号/转义等价）后多词空格分开、每词须命中同一单元，字段含 tag/中文名/别名/IP/维度值/层级（含 T5/T6/T7 代码）/头部标记/tier/指纹/usage_notes，≥3 字词另允许在 tag·中文名·IP 紧凑串中按序缺字子序列命中（如「明日舟」→明日方舟；基准见 `tests/test_library.py`）。
 - Sample images: 来源为 **thetacursed → animadex → Mooshie 2 → Mooshie 1**（四源均手动开关、p2/p1 分开可选，默认仅 thetacursed；2026-12-28 维护者决定 theta 第一、animadex 第二，mooshie 指令性探针降权），无该来源时不回退，`<img onerror>` 占位降级。
 - Tier 语义（2026-12-27 重定义）：`tier` 为用途等级（选用优先级）——公式 A 案（volume≥2500 且 uniqueness>3.77 →T0；≥1500 →T1；≥800 →T2；其余 T3），24 条人工 uplift 只升不降（旧 T0 逐人核准：10 人保 T0、5 人保 T1；无体量 IP 名家 9 人），校验器按公式+overrides 复算；分布 T0 36 / T1 96 / T2 331 / T3 161。界面仅 T0/T1 角标，不设筛选轴。风格单元已删 tier 字段。旧来源批次语义快照原件已随整理移出；规范全文 `docs/fingerprint_guide.md`，`tier_semantics` 已写进主库。
 - Dimensions: 保留物理键 `medium/tone/subject`，语义按 Scheme A 写入 `dimension_semantics`（tone=氛围多选，subject=可选 context，style subject N/A）。覆盖率见生成的 `docs/dimension_coverage.md`。维度迁移候选已结案（0 候选 / 0 歧义，payload 已随整理移出）。
 - Audit archive: 指纹批次 4–16 报告、维度判读记录与封存 `fp_batch.py` 等审计产物已随 2026-12-28 整理移出版本库，结论均已写回主库与下方 dated 记录；正文中 `audit-out/...` 路径为历史位置，非现役任务输入。
-- 已删字段（禁止回流，校验器强制）：quality_tier/volume_tier/uniqueness_score_tier/render_tier/render_notes/best_for/verified/trust_basis/trust_note/quality 对象/style 旧 medium/ip_name/ip_display/ip_key/ip_zh/ip_en/顶层 dimension_counts 与 trust_model。质量角标已删（`*_raw` 数值与阈值留数据不上页面）。指纹已去 `**` Markdown（146 条）；117 条与指纹小标签重复的 artist `usage_notes` 及 54 条重复 IP 警告句已删（迁移明细原件在 git 历史）；4 条 `name_zh` 尾随 `\` 已订正。
+- 已删字段（禁止回流，校验器强制）：quality_tier/volume_tier/uniqueness_score_tier/render_tier/render_notes/best_for/verified/trust_basis/trust_note/quality 对象/style 旧 medium/ip_name/ip_display/ip_key/ip_zh/ip_en/顶层 dimension_counts 与 trust_model。质量角标已删（`*_raw` 数值与阈值留数据不上页面）。指纹已去 `**` Markdown（146 条）；117 条与指纹小标签重复的 artist `usage_notes` 及 54 条重复 IP 警告句已删（迁移明细原件已随历史重写移出，结论见 dated 记录）；4 条 `name_zh` 尾随 `\` 已订正。
 - Alias 清理（迁移报告全列，共 35 条）：删除 30 条 style 自指 alias、`painterly → impressionism` 跨单元 alias；`@neco → @necojishi/@necomi`、`@blade (galaxist) → @dagasi/@yohane` 跨单元 alias 解绑（6 个单元本体全部保留，身份是否同人待人工裁决，解绑可逆）。校验器禁止任何自指/跨单元 alias。
 - Deferred archive: `data/deferred_candidates_archive.json`（897 条，仅 tag+status），仍在 manifest 哈希内；其重复 MD 渲染副本（`docs/deferred_candidates.md`）已在去重时删除，JSON 为唯一副本。归档语义：`暂缓—待头部画师信息整合`，达标可晋升移出（非永久排除，2026-12-27 维护者纠正）。
 - Frozen history: 双 review JSON/MD 与一次性脚本（match_quality/review_dimensions/review_taxonomy/migrate_data_model/migrate_v04）等冻结档案已随 2026-12-28 整理移出工作树，校验器从不回写 review；`match_result.json` 已删。
@@ -33,7 +33,7 @@ Project root: 仓库根目录（clone 后任意本地路径；沙箱内为 `/hom
 
 1. **维度补值政策（pivot 后）**。详细指纹生产停产（2026-12-27）；medium/tone 仅按逐批批准的视觉判读补填（F0 队列 110 人已粗收尾；自动通道未过门槛禁止充数）；不迁移 `传统媒介`/`波普插画` 等 legacy 词，54 个空指纹 IP 覆写 style 不自动补值。Scheme A 结构部分由 v0.4 落地（语义元数据、`prompt_layer`）。
 2. 全量 URL 扫描已撤回；`scripts/check_url_liveness.py` 仅供明确点名的单 URL。图片健康以抽样为准（2026-12-27 抽样 12/12 存活）。
-3. 不恢复模型出图、逐张人工确认或替代验证体系；不自动合并标签、提升 deferred/verified（verified 字段已删）、删除历史证据须谨慎评估（整理移出物在 git 历史中）。
+3. 不恢复模型出图、逐张人工确认或替代验证体系；不自动合并标签、提升 deferred/verified（verified 字段已删）、删除历史证据须谨慎评估（整理移出物已随历史重写不可取回，只留结论）。
 4. 静态单文件 HTML + 原生 JS + Python 标准库构建不变；模板在 `scripts/template.html`，不要把页面写回 Python 字符串。
 5. 修改主库前先提交当前状态（一批一提交即备份点），并用 `validate_library.py --rebuild` 同步；`--rebuild` 连跑两次应幂等（已验证）。
 
@@ -43,7 +43,7 @@ Project root: 仓库根目录（clone 后任意本地路径；沙箱内为 `/hom
 
 **需维护者裁决（未裁决前不要动手）：**
 
-1. **推送**：`main` 领先 `origin/main` 若干提交（2026-12-28 同步时点本地 ref 计 8 个，以本机 `git status` 为准）；在维护者本机执行 `git push origin main`（沙箱无 GitHub 凭据）。
+1. **推送**：2026-12-28 收工整理已重组提交历史（全仓 8 个提交，`77b8d11` 之后的视觉迭代压为定版提交，见文末收工记录），须在维护者本机强制推送：`git push --force-with-lease origin main`（lease 校验失败时先 fetch 核对远端再用 `--force`；沙箱无 GitHub 凭据）。
 2. **subject 轴去留**：171/616 已填、筛选面板已摘除；原 tag 分布 proposal + 逐人复核（guide §4.3）从未执行。二选一：正式关停补全队列维持现况，或立项 proposal。 **2026-12-28 裁决（第一性原理）：关停补全队列**——覆盖仅 171/616、分布集中于默认值类、探针题材本不可判断；已有数据保留于卡片维度与搜索，不再补填，筛选面板不恢复。
 3. **F1 升级队列关停**：233 条老短指纹升级重写原排在 F0 队列之后，pivot 停产逻辑同样适用（指纹不进生成）。建议正式关停；关停后同步 guide §5 的 Tier×F 队列与 F3 表述。 **2026-12-28 裁决：关停**——指纹不进入生成，升级重写无收益面；存量短指纹保留并可搜索。
 4. **派生角标**（顶流/百搭/IP主美）：公式派生不采用（百搭种子现行全 T2/T3、T0 有 ip_id 仅 1/36，公式恰分错）；2026-12-28 改为手工 `data/head_marks.json` 清单落地（见文末记录）。
@@ -174,3 +174,23 @@ Project root: 仓库根目录（clone 后任意本地路径；沙箱内为 `/hom
 **深色模式与紧凑顶栏（2026-12-28，已执行）**：回应维护者「页面太白、顶栏太高、窄屏未适配」——① `prefers-color-scheme` 深色配色（中性深灰面 + 提亮朱砂，徽章/图片底/阴影全量变量化，小字对比度保持 ≥4.5:1，`theme-color` 双套随系统）；② 筛选区改可收起面板：常驻仅搜索行 + 提示层行 +「筛选」开关（带活动筛选计数徽章），堆叠提示/画法/氛围/头部/来源行收进面板；桌面默认展开、窄屏默认收起、URL 带活动筛选时自动展开，开关带 `aria-expanded`；③ 移动端标题/统计/间距压缩、行标签回归行内（此前误设整行独占加倍行数），首屏可见首张卡片；④ 修复重设计时堆叠规则行多余 `</div>` 导致面板未包住各筛选行、其后各行脱离 `.inner` 容器的嵌套错误（>1640px 宽下各行会错位）。浏览器实测：深色底色与图片渲染、移动端收起/展开/徽章计数/深链自动展开、桌面默认展开均正常，零错误。同日工作区清理（沙箱侧，不入仓）：删 skills-study 四仓克隆 277MB、历史 bundle 23MB、旧轮次审计截图与补丁草稿，工作区回落至约 95MB。
 
 **浅色降眩光 + 手动深浅切换 + 字型精修（2026-12-28，已执行）**：维护者反馈浅色太白、无深浅切换不知深色长相、文字太普通——① 浅色底色由近白 `#FAFAF9` 下沉为暖纸 `#EFEDE7`、卡面 `#FCFBF8`、边线/次级面同步暖化（其余语义色不变）；② 新增三态主题切换（跟随系统→浅色→深色循环，页眉右上 pill 按钮带 SVG 图标与当前态文案，`localStorage` 记住选择，`data-theme` 覆盖系统偏好并同步 `color-scheme`）；③ 字型精修：标题字号/字距提升、统计数字改衬线 900、筛选行标签改衬线宽字距、分区标题加字距、tag 16px、中文名升为半粗标题级、指纹 14px/1.7 行高、徽章与按钮加微字距。浏览器实测：浅色系统下手动切深色即时生效且刷新保持、深色系统下手动切浅色生效、回跟随系统后与系统一致，零错误。
+
+**顶栏再压缩 + 深色对比度重做 + 删除图片冗余文案（2026-12-28，已执行）**：维护者反馈字型放大后顶栏过高、深色选中态等对比度未做出来、每卡「已选 x 张 · 点击放大」冗余——① 顶栏压缩：页眉内边距/标题（44→34px 上限）/统计数字行收紧、副标题放宽至单行，bar 内边距、行距、chip/tab/src 高度（34→28px）、搜索框高度全面下调，两条说明行（堆叠规则、来源说明）缩短；桌面 sticky bar 展开约 247px、折叠 93px，移动端折叠 93px（提示层 seg 改单行横滑、筛选按钮回归同行，此前窄屏折两行把按钮挤到单独一行）。② 深色重做：根因是选中态用 `--ink`——浅色下深底白字、深色下 `--ink` 本身变浅，反转失效。新增语义令牌 `--on-bg/--on-fg`（选中态黑白 pill 两套主题都成立）与 `--accent-fg`（朱砂按钮文字：浅色白字、深色深字），`.tab.on/.chip.on/.bdg.t0/.skip`、筛选计数徽章、顶流徽章、主按钮与对话框主按钮改用之；深色面层提亮（surface `#1E1E1B`、line `#383832`）、muted 提亮至 `#A6A29A`、搜索框改用底色做凹陷、令牌块写明 `color-scheme`、失败占位 SVG 改中性色双主题可用。实测对比度：提示层/chip 选中态 15.6:1、主按钮 5.1:1、说明文字 6.6:1（此前提示层选中约 1.1:1）。③ 删除每卡 imgcap 文案与 CSS（张数由缩略图直观可见，放大有 zoom 光标、hover 与 aria-label）。④ 滚动偏移改动态：JS 按 bar 实高写 `--baroff`，面板展开/折叠/缩放后自动跟随，替代写死的 150/168px。浏览器实测双验（computed style 数值 + 截图）：首轮复测发现深色令牌块闭合括号缺失致后续整段样式被吞，已当场修复重验；浅色/深色/移动端三态截图与交互均正常，零错误。
+
+**深色分隔强化 + 行标签字重提升（2026-12-28，已执行）**：维护者反馈深色下选中项无「圈」、分隔线看不出、卡片/选项与背景对比不显现，「提示层」标签相比右侧选项文字与上下空白太单薄——① 深色令牌再分层：surface `#1E1E1B`→`#22221F`、seg→`#30302C`、line→`#4A4A44`、line2→`#3F3F3A`、line-strong→`#61615A`、imgbg→`#2C2C28`（两深色块同步）；② chip/来源/维度标签描边改 `var(--line-strong)`、主题按钮同改，seg 容器加 `border:var(--line)`，卡片加基础投影（`0 2px 12px var(--shadow)`，hover 仍为深投影），卡内 `.imgs/.cp` 分隔沿用 line2 故同步显现；③ 选中 pill 加容器色间隔环（tab 用 `--seg` 色、chip 用 `--surface` 色的 2px box-shadow ring），与容器之间形成明确「圈」；④ 行标签 `.lab` 改衬线 15px/900、色由 ink2 提为 ink、列宽 50→58px（移动 44→52px），相对右侧 12px 选项在字重与字号上拉开层级，与行高（28px）仍兼容不增高。实测：深色 chip 描边 rgb(97,97,90) 对 bar 面 rgb(34,34,31)、卡片描边 rgb(74,74,68) 对页底 rgb(17,17,16)，浅色/深色/移动三态截图均确认标签与分隔显现，37 测试全过，零错误。
+
+**标签分级纠偏 + 卡片/页面明度差拉开（2026-12-28，已执行）**：维护者指出上一批把「提示层」与画法/氛围等副标签一起加粗（共用 `.lab` 类过度应用），且卡片与背景对比仍不明显——① `.lab` 恢复衬线 13px/600、ink2 色、列宽 50px（移动 44px），仅 `#lab-layer` 单独保留 15px/900、ink 色、58px（移动 52px），主区标题与筛选副标签重新分级；② 卡面与页底明度差翻倍拉开：浅色页底 `#EFEDE7`→`#EAE7DE`、卡面 `#FCFBF8`→`#FFFDF8`、主线→`#CFC9B8`、内线→`#DBD6C6`、投影加深至 `.18`；深色页底 `#111110`→`#0E0E0D`、卡面→`#262622`、seg→`#343430`、主线→`#55554E`、内线→`#45453F`、强线→`#6E6E64`、图片底→`#32322C`（两深色块同步，theme-color 元信息同步）。实测：浅色卡/页底亮度比 1.216、描边/页底 1.34；深色卡/页底 1.272、描边/页底 2.57，两主题截图人眼复核卡片轮廓明确浮于页底之上。37 测试全过，零错误。
+
+**深色对比改走卡面侧（页底不再压黑，2026-12-28，已执行）**：维护者指出上一批思路不一致——浅色靠提亮卡面、深色却去压页底，而页底本已贴近黑、再压人眼无感。纠正：深色页底由 `#0E0E0D` 恢复为 `#131312` 不动，仅提卡面侧——surface `#262622`→`#2E2E2A`、seg→`#3A3A35`、imgbg→`#383832`（两深色块同步，theme-color 同步恢复），线色/投影不变。实测深色卡/页底亮度比 1.364（上一批压底方案为 1.272 且增量全在不可感的黑端）、描边/页底 2.47、muted 说明字/栏面 5.36；截图人眼复核卡片与 bar 明确浮于页底之上。浅色方案不变（中段亮度两边拉均可感）。37 测试全过，零错误。
+
+**深色图片亮度压制 + 带图实拍复验（2026-12-28，已执行）**：维护者指出深色截图与浅色完全没法比——复盘发现近几轮深色截图均因沙箱到 thetacursed CDN 不可达而只截到未加载的空图区灰块，以空块判视觉。纠正验证方法：截图前轮询等 `.card img` 的 `naturalWidth>0` 达 4 张以上（沙箱不可达时切 animadex 源仅作验证，页默认不变）。同时样本图多为白底插画，在深色下亮度发光、与卡面脱节——深色主题给缩略图加 `filter:brightness(.92)`（`data-theme=dark` 与系统深色且非强制浅色两路径，放大查看不压制），浅色 `filter:none` 不变。带图深色实拍（`visual-audit/round16/40-dark-full.png`、41）：顶栏分层、卡片图片与文字、选中环与 chip 描边均与浅色同构呈现。37 测试全过。
+
+**深色卡面再提一档（暖灰面，页底不变，2026-12-28，已执行）**：维护者指出卡面色对比仍不如浅色明显、甚至看不出——此前 surface `#2E2E2A` 对页底 `#131312` 的差距在深色区仍被感知压缩吃掉。纠正：深色面层整档上移并与浅色暖纸同色系——surface→`#37332E`、seg→`#454039`、imgbg→`#403C36`、line→`#5F594F`、line2→`#4E4A43`、line-strong→`#7A746A`、muted 同步提亮至 `#B3AEA2`（保小字对比），页底仅由 `#131312` 微调为同系暖黑 `#131110`（两深色块同步，theme-color 同步）。实测深色卡/页底亮度比 1.502、描边/页底 2.72、muted/栏面 5.67；带图双主题同框复核（`visual-audit/round17/43-dark-full.png` 与 44-light-full）：深色卡面暖灰块明确浮于黑底之上，与浅色白卡浮于暖纸同等醒目。37 测试全过。
+
+**深色卡面再提一大档（surface #4A463F，2026-12-28，已执行）**：维护者仍反馈肉眼看不出卡/面对比并要求再提——复盘确认此前判断失真：以放大截图的像素差与 ΔRGB 数值代替感知判断，低估暗端感知压缩。此批整档上移：surface `#37332E`→`#4A463F`、seg→`#555148`、imgbg→`#4F4B44`、line→`#6E675C`、line2→`#5A554C`、line-strong→`#8A8478`、ink2→`#D8D5CB`、muted→`#C2BDB0`（两深色块同步），页底 `#131110` 不动。实测卡/页底亮度比 2.007、描边/页底 3.37、muted/栏面 5.0；带图实拍（`visual-audit/round18/45-dark-full.png`）卡面暖灰块明确浮于黑底，与浅色白卡浮于暖纸同等醒目。37 测试全过。
+
+**深色卡面再提一档（surface #555149，2026-12-28，已执行）**：维护者确认上一档好转但仍差浅色一截，要求再提——surface `#4A463F`→`#555149`、seg→`#625D54`、imgbg→`#5C5850`、line→`#7C766B`、line2→`#69645B`、line-strong→`#98928A`、ink2→`#E6E3DA`、muted→`#D6D1C6`（两深色块同步），页底/浅色不变。实测卡/页底亮度比 2.384、描边/页底 4.18、muted/栏面 5.19（文字对比未被提亮吃掉）；带图实拍（`visual-audit/round19/47-dark-full.png`）卡面与黑底分离度已达浅色量级。37 测试全过。
+
+**收工整理（2026-12-28，已执行）**：维护者宣布收工——① 工作区清理（沙箱侧，仓外）：删除 `visual-audit/` 十轮审计截图与脚本（约 15MB）、`sister/` 参考克隆（约 8MB）；保留仓库外两份复审文档与 `~/neat-freak-skill-backup/`，及本次整理前的历史 bundle `~/anima-history-backup-20261228.bundle`（推送确认后可删）。② 文档对齐（活章节）：AGENTS/README/handoff 补入三态主题与可收起筛选面板的现行描述，HTML 体量更新为约 557KB，删除「原件在 git 历史」等历史重写后不成立的承诺，推送方式改为 force-with-lease；dated 记录不改。③ 提交历史整理：`77b8d11` 之后 8 个视觉迭代提交（顶栏压缩、深色对比多轮、标签分级、卡面提亮、图片压亮）压为 **1 个定版提交**（模板/生成页/manifest/handoff），其后 1 个文档对齐提交；`ea7dabf`…`77b8d11` 六个提交不变，全仓共 8 个提交，最终树与整理前差异仅文档对齐处。远程更新须强制推送（见 Open items #1）。
+
+**风格三层统一不放图 + 标题英文（2026-12-28，已执行）**：维护者裁决——IP 硬覆写明确不放图，同理氛围软注入、媒介滤镜也明确不放图。核查证实数据层三类本就无样本图（T5 32 / T6 54 / T7 16，sample_images 全空、images_pending 全 0），不一致仅在页面：T6 不显示任何图区，T5/T7 显示「暂无样本图（文本词条）」占位。现 `imgsHtml` 开头对非 artist 层直接返回空（与是否有数据无关，画师层行为不变），三类风格层统一为纯文本词条；AGENTS §8 同步入册。另网站标题（浏览器 `<title>` 与页眉 H1）由「Anima 视觉风格库」改为英文「Anima Style Library」。实测：三层筛选下卡片数 32/54/16、img 与 .noimg 计数均为 0，画师层图片不受影响，37 测试全过。
