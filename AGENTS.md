@@ -44,20 +44,20 @@ python3 scripts/check_url_liveness.py --url '<artists.json 中的问题 URL>'
 `validate_library.py` 做语义校验（tier/prompt_layer/维度词表/alias 交叉引用/ip 注册表/头部轻标注/images_pending 数据一致性）与派生同步检查；检查通过不证明画师身份、图像质量或 CDN 可用性（图片有 onerror 占位降级，CDN 存活以抽样为准）。`tests/test_library.py` 含变异用例与搜索基准；CI（`.github/workflows/ci.yml`）跑编译、rebuild、派生同步门（`git diff --exit-code`）、只读校验与单测。有意数据变更应先提交当前状态并通过 `--rebuild` 同步，不手改校验器或 manifest。
 
 ## 7. Git 工作流与提交规范
-本地 Git 仓库位于项目根目录，当前分支为 `main`，已配置 `origin`：`https://github.com/wudioql/Anima-Style-Library.git`。不要自动提交、推送或新增/修改远程。GitHub Pages：`.github/workflows/pages.yml` 于 push `main` 部署根目录单文件页（artifact 仅含 `anima_style_library.html` → `index.html`）；首次启用在仓库 Settings → Pages 将 Source 设为 GitHub Actions，发布至 `https://wudioql.github.io/Anima-Style-Library/`。
+本地 Git 仓库位于项目根目录，当前分支为 `main`，已配置 `origin`：`https://github.com/wudioql/Anima-Style-Library.git`。不要自动提交、推送或新增/修改远程。GitHub Pages：`.github/workflows/pages.yml` 于 push `main` 部署根目录单文件页（artifact 仅含 `anima_style_library.html` → `index.html`）；首次启用在仓库 Settings → Pages 将 Source 设为 GitHub Actions，发布至 `https://wudioql.github.io/Anima-Style-Library/`。workflow actions 已升 Node 24 运行时（checkout@v5、configure-pages@v6、upload-pages-artifact@v5、deploy-pages@v5；CI 同升 checkout@v5 / setup-python@v6）。
 
 ## 8. 关键设计原则与约束
 - 修改主库前先提交当前状态（一批一提交即备份点；`backups/` 已 gitignore，不再入仓），并通过 `validate_library.py --rebuild` 同步派生文件。
 - 不自动合并标签、提升 deferred、删除历史证据或提交推送。新增画师准入见 fingerprint_guide §8（存在性双查 + 样本源；禁止按 theta 体量删存量）。
 - 全量 URL 扫描已撤回；不要恢复模型出图、人工逐张确认审核或替代验证体系。仅在用户明确要求时检查指定的单个 URL。
 - 维度补值政策（2026-12-27 pivot 后）：详细指纹停产；medium/tone 仅按用户逐批批准的视觉判读补填（探针图只判渲染与氛围，不判 subject——题材为提示词给定）；未经批准不填值、不迁移 `传统媒介`/`波普插画` 等 legacy 词；WD14/tag 自动通道未过门槛（P≥0.6/R≥0.5），禁止以自动标签充数。Scheme A 语义已写进 `dimension_semantics`。
-- 浏览器默认全量显示（按 prompt_layer 分组），搜索为归一化分词模糊匹配（小写、`_`/`@`/括号/转义等价，多词分开且每词须命中同一单元；字段含维度值与指纹，T5/T6/T7 层代码可搜，≥3 字允许紧凑串缺字子序列）；卡面无体量/独特性角标（2026-12-28 删除，阈值过期）；样本来源为 thetacursed/animadex/Mooshie 2/Mooshie 1（四源均手动开关、p2/p1 分开可选；2026-12-28 维护者决定 theta 第一、animadex 第二、默认仅 theta，mooshie 指令性探针降权），无该来源样本时显示提示不自动回退，不设 cover/gallery。风格三层（T5 氛围软注入/T6 IP硬覆写/T7 媒介滤镜）为纯文本词条：数据层无样本图、页面不显示图片区（2026-12-28 维护者裁决）。
+- 浏览器默认全量显示（按 prompt_layer 分组），搜索为归一化分词模糊匹配（小写、`_`/`@`/括号/转义等价，多词分开且每词须命中同一单元；字段含维度值与指纹，T5/T6/T7 层代码可搜，≥3 字允许紧凑串缺字子序列）；卡面无体量/独特性角标（2026-12-28 删除，阈值过期）；样本来源为 thetacursed/animadex/Mooshie 2/Mooshie 1（四源均手动开关、p2/p1 分开可选；2026-12-28 维护者决定 theta 第一、animadex 第二、默认仅 theta，mooshie 指令性探针降权），无该来源样本时显示提示不自动回退，不设 cover/gallery。风格三层（T5 氛围软注入/T6 IP硬覆写/T7 媒介滤镜）为纯文本词条：数据层无样本图、页面不显示图片区（2026-12-28 维护者裁决）。页面支持浅/深双主题（默认跟随系统，页眉按钮手动三态切换并以 localStorage 记住偏好）；筛选面板可收起（桌面默认展开、窄屏默认收起，带活动筛选的深链自动展开，收起时「筛选」按钮徽章显示活动筛选数）。
 - `family_tags` 与 `category` 已于 B 档废除并删字段（校验器列为死字段拒绝回流）：前者无选择价值，后者语义由 `prompt_layer` + `ip_id` 覆盖；tier 自 2026-12-27 为用途等级（§3），是选用优先级信号，不得改作 prompt 分类轴。
 - 死字段（v0.3 的 quality_tier/verified/trust_*/render_notes/best_for 及多套 ip_*、quality 对象、dimension_counts 存储值）已删除，禁止回流；`*_raw` 数值与 `quality_thresholds` 保留在数据中供核对（质量角标已删，不再运行时派生）。
 
 ## 9. AI 代理行为守则
 - 当前状态以实际 JSON 与 `docs/handoff.md` 为准，不依赖旧 review 叙述。
-- 不重跑已冻结的一次性脚本或已归档文档所描述的操作（工作树已无此物，见 git 历史）。
+- 不重跑已冻结的一次性脚本或已归档文档所描述的操作（工作树已无此物，结论见 handoff dated 记录）。
 - 用户明确留待后续的项目不得擅自检索、回填或合并。
 - 2026-12-28 起仓库只保留现役文件集（见上条整理说明）；不把已移出内容改造回新的逐张审核流程。
 
