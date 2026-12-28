@@ -1,0 +1,3596 @@
+{
+  "schemaVersion": 1,
+  "archivedAt": "2026-12-27",
+  "source": "artists.json.candidate_pool_deferred (pre-migration)",
+  "count": 897,
+  "items": [
+    {
+      "tag": "@2pineapplepizza",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@38 \\(sanjuuhachi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@3pel1",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@95---",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@9degree",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@a maru",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@a-shacho",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@a20 \\(atsumaru\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aburage \\(motimotigg20\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@adelie cat",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@agoto",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ai dongdong",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ai xiao meng",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aida \\(chinhung0612\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ainimo5",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ajirui",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@akai 999",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@akaneko \\(redakanekocat\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@akiakane",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@akihare",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@akizero1510",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@akramness",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@al guang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@alcxome",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@almic",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@alphonse \\(white datura\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aluce",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@alver",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@alzi_xiaomi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ama mitsuki",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ame usari",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@amei zhao",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@andi 1021",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@andrewcockroach",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@anhao1224",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ankoro mochi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@anno aano",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ao",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ao \\(ao0 0nemu\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ao+beni",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aoaso",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aoin",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aoiro oto",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aoma \\(xuanzexuexi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aq ll",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@araneesama",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@arlizi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@arowana2111",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aruk",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@asakuraf",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@asano \\(kazusasn\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ashima \\(roro046\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@asiri senpai",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aspara",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@at wang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ata-zhubo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@atelier umiyury",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@atha \\(leejuiping\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@atie1225",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@au \\(d elete\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@awe \\(adorableduckyy\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@axleaki",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@aya \\(lezon\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@baek hyang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@bai qi-qsr",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@baichuan baichuan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@baifeidaiwang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@bangsom",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@bartolomeobari",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@bespin",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@betabeet",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@bingwei huang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@blvefo9",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@bukurote",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@buri \\(retty9349\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@butterchalk",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@c cand1e",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@caicaicaicai ni caicai",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cangchen",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@carol cao",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ceey",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@chaosringen",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@chen bin",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cheonyeon-hi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cherico",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cherrymaru",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@chiaspicy",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@chigusa7h",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@chongzhen 085",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@chooco \\(chocoshi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@chunbuchou",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@chunkyeggy",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@chyoel",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cierra \\(ra-bit\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cine \\(wazd0183\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cloba",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cloudyman",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cmpovar",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cocoballking",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@colyba",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@coria",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@coro fae",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cotono \\(nazekun\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cotta \\(heleif\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@crab d",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@csyday",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cui \\(jidanhaidaitang\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@cyclecircle",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@da tengzi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dadijiji",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@daimaou ruaeru",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@danbaofan omuless",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@daniel deng",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dare no inarikami",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@darico",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@daruma owl",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dasha",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@daylightallure",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ddal",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@deatiose",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@denn \\(naluse flow\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dio knarf",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dl \\(dl 6ix\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dlgeria",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dm \\(dai miao\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dolphro-kun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dongho kang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@doran \\(doran7280\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dore \\(gilles dore\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@doubutsunoujyou",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@driedflower",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@drowzzi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dsmile",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@dusk ming",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@duto",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@e name",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ea ateu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@echj",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@edwin huang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@egawa akira",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@eliza 804",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@elodeas",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@emmmerald",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@emurina",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ender xiaohai",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@endou okito",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@enpe",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ergouzi echo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@esukee",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@etama quomo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@eungi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fagi \\(kakikaki\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fagun yibei",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fal maro",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fan mu zhang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fangxiang cuoluan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ferret-san",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fishine",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fizintine",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fjsmu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@flantia",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@flippy \\(cripine111\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fov ps",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fre \\(haochilanzuo\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@freng",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@frost fog",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fudepenbrushpen",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fumiko \\(mesushi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@furioso",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fuumi \\(radial engine\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@fuunyon",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gagaimo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gaku",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gamuo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gawako",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gejiandenghuo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gemi333",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@geolim",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@giraffe three",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gohanduck",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gomzi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gongzuotianxiadiyi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gorgeous mushroom",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gotou \\(nekocat\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gtsleep1200",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gua61",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@guaisanmu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gwayo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@gyoukan \\(jfxc\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hagimorijia",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@haijin",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@haku geroda",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hakusai \\(tiahszld\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ham melon \\(iloha 24\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hamafugu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hamashima shigeo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hamita \\(rikopin ika\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hamunezuko \\(nezukonezu32\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hanaseto",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hanataro \\(sruvhqkehy1zied\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hanekoto",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hanomido",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hanozuku",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@happoubi jin",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@happyongdal",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@harrymiao",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@harukui",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@haruri",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hassan \\(sink916\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hasu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@haun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hayashikana",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hayun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@heikokuru1224",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@henreader",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hidulume",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@higashiyama shou",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hikaku \\(siyrgr\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@himuro yukichiko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hiranko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hirayama kanna",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hiro \\(dismaless\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hironii \\(hironi3\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hito komoru",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hitohachan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hitokoto",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hoji \\(hooooooooji1029\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hollning",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@homutan \\(syjg2733\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hong \\(white spider\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hoshi \\(snacherubi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@housou-kun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@huang gua",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@huangdanlan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@huashijw",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hug \\(yourhug\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@huhi \\(huhi 1211\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@huli xiaobai",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@huu \\(dighapdlxm12\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hxxg",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@hyatsu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@iamthekingofegg",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ibara dance",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ibuki satsuki",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@icecake",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ichigoh",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ichikawa haru",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ichisaku",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ikeda ruriko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ikuta41",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@illumi999",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@im honeybread",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@indai \\(3330425\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@indol",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@infukun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@inu totemo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@irple",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ishigaki takashi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@isshiki \\(ffmania7\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@itefu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@iuew",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@iumu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@iuui",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@iwai ku tsuki",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@iwako \\(eiken3kyuboy\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@iwamoto zerogo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@j.c.14",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jabara tornado",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jacknife",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jadetilaurant",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jdge",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jenmin12",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jessica wijaya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jeze",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jia redian ruzi ruzi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jiankun yu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jima",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jiuxiaoshi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@john kafka",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@jonpei",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@junito715",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@junwool",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ka \\(marukogedago\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kagenoyuhi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kaiaik \\(zheliakaina\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kaido jun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kajatony",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kamatoyu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kame \\(3t\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kamui \\(kurohshiro1\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kanechi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kaneni",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kaninn",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kanji \\(nievart\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kanniiepan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kaoming",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@karanagare",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kararage tsune",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@karasu btk",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@karasu kame x",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@karo \\(karohroka\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@karyln",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kasa \\(hitori sanka\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kataruruni",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kawa683",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kawachi rin",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kawaguchi \\(mojacome\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kayahara",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kazari tayu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kazunehaka",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kazutake hazano",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@keiko \\(um7mr1\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@keishin",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kele mimi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kfr",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kibadori rue",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kidmo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kieed",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kim eb",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kimura 731",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kinako \\(shiratama mochi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kink \\(tortoiseshell\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kinohara kossuta",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kinokohime",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kinty",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kirrrara",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kisaragi kaya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kisumi rei",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kittew",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kji \\(rozo\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kkamiiz",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kkia",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kocir",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@koh \\(minagi kou\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kokko \\(kokko3045\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kokuto \\(kurousagi1210\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@komomo \\(2899\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@komorihikki",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@konya karasue",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kotarou \\(kot mochi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kotobuki nashiko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kotowaza",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kotteri",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kou futoshi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kouhiipan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@koujuan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kouyafu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@koze niire",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kozzz y",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@krin \\(krinnin\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kuga huna",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kumagai yuka",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kumanz",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kumaori jun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kumatangent",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kurattes",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kureha mitsushige",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kurehalxxx",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kurikabacha",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kuroduki",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kuroduki \\(pieat\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kuroimori",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kushami deso",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kuzuvine",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kyano \\(kyanora3141\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kyo zip",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kyusoukyu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@kz oji",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lakilolom",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lal",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lal!role",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lam \\(ramdayo\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lard \\(kumazakiyuta\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lazool 721",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lemon89h",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lemontea",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lemtun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lentain",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@leviathan \\(hikinito0902\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@li nauu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lifeline \\(a384079959\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@light \\(nightty45\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lin qing \\(phosphorus 1104\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@linfi-muu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lino chang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lirseven",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@liu2e3ing",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@liz \\(piyoko piyop\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lobelia \\(saclia\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lococo:p",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@loika",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lokman lam",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@luminyu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lunch \\(lunchicken\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@luozhou pile",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@luvluvvox",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@luzi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@luzi/fengli nanzi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@lyoo \\(gajyago\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mackia",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@maeka \\(kumaekake\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@magion02",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@magotsuki \\(hurray\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@maidcode1023",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@maiqo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@majamari",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@majiro \\(mazurka\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@maka \\(mksrw\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@makoron117117",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@makoto \\(roketto-massyumaro\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mana \\(remana\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mandrill",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@manfung",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mannack",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@maple \\(abc2215\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@masami chie",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mashima saki \\(mashimasa\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mashiro ka",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mashiro kta",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@matayoshi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@matsogum",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@matsuo hiromi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@matsuura kento",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@matumot",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mawaru \\(mawaru\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mbr90munouk",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mechari",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@megumiya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@meinoss",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@meion",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@meisansan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@meltyrice",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@memory mie",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mento",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mgong520",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@miaosu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@midfinger",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@midori foo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@midori xu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@migo45",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@migolu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mihifu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mikey pie",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mil \\(xration\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@milbi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@miliya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@milkychu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ming zhentan allk",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@minj kim",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mint-tan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@misaka 12003-gou",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@missile228",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@misumigumi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mitsubachi \\(roundbee\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mitsuki3s kir",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@miura-n315",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@miwano rag",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mizumi zumi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mizutame tori",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mochi upamo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mochizuki shiina",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@modare",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@moemoepiano",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mogumo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mogutofuoes",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mokaffe",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mokarooru",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@molu stranger",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@momosu momo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mon \\(monmon2133\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mont blanca",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@moo n moko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mors gn",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@moryo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@moyori",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@moyu marginal",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mr. owlish",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mrilsweet",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mrt mr",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@mura karuki",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@muto \\(n0sug4r\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@myluche",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@naaga sonomono",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nababa",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nadegata",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nakamura hinata",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nakashima \\(pluscolor\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nakauma",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nakkar",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nameno92372763",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nametakeko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nanahara shie",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nanase \\(nanataroo 7\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nanase miri",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nannaspad",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nanoka san",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nanora",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@narue",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@naruto maki \\(naruto05\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@narynn",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nasi w2",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nat the lich",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@natsuba002",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@navvvtis",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@neg \\(101neg\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@negimapurinn",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@neko blow",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nekobell",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nekodayo22",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nekojira",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nekome toworu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nekosuke \\(oxo\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nekoyama iori",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nenecrepe",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nerio \\(neri akira\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nevakuma \\(fanfanas\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nian \\(zhanian\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nightcrow",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@niiya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nilitsu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ninebell",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nishihara isao",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nishikikope",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nishimura eri",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nitanda cona",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@niukou kouzi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nizuma",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nocras",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nokoya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@noland",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nonokuro",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nopossumachine",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@norikoi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@noriuma",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@norizc",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@novelance",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@noyu \\(noyu23386566\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ns404",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nuda",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nueegochi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@null \\(skev7724\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nyan \\(reinyan 007\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nyansky",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@nyatabe",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@o0oherb",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@odd \\(hin yari\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@oekaki taro",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@oharu-chan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@oimo imoo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@okazaki oka",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@okku",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@okota mikan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@omces96",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@omen hohoho",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@omone hokoma agm",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@omurice \\(304975636\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@omutatsu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@onineko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@onono imoko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@oohhya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@openvl",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@opood",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@opossumachine",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@orange mikan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@orange sekaii",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@orie h",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@orihira",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@oshioshio",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@others \\(gogo-o\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@oto1 030",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@overine19",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@oyuyu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ozaki domino",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ozureiji",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@palow",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@panni xing",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@parai0",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@parororo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pigeon666",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pinakes",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pine \\(angel4195202\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pingo1109",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pipi \\(pipinavigation\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pixiescout",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@piyodera mucha",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@piyodesu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@plumw",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pluvium grandis",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pofu31",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pokimari",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pole mura",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pong \\(pong o0\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ponpu \\(pumpkinsinclair\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@potg\\(piotegu\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pottsness",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@powa \\(36iii\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pretty-purin720",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pro-p",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@pumpkinspicelatte",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@putong xiao gou",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@qianqianjie",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@qinglai haiji",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@qiqu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@qmthtdy",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@qtian",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@qtonagi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@quuni",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rafaelaaa",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ramudia \\(lamyun\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rangu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rcs 4",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@reagan long",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@red medicine",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@redum4",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@reeh \\(yukuri130\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rei \\(sanbonzakura\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@reia",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rekaerb maerd",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@renjian shilian",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@reoen",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@requiem \\(requiem art\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rexxxxder",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rhasta",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ribao",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rido \\(ridograph\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@riesun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rifu002",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rin31153336",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ritao kamo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rolua",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rororo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rosuuri",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rounin \\(amuza\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rrr \\(reason\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rsef",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rubi-sama",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rubi-samaasanagi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rumic 0620",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@rumoon",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@runta",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ruoganzhao",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ruriri",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ryein",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ryota \\(ry_o_ta\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ryuuforkaf",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sade abyss",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@saiga tokihito",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sainome \\(imveryfinethx\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@saisho \\(qpoujr\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sakakiba misogi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sakauchi waka",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@salmon88",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@samidare \\(hoshi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@samo \\(shichun samo\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@samuelyounart",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sanamaru \\(sana79261827\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sanmen",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sansan \\(dongfangzhong111\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sanyue xun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sapphire \\(nine\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sasa kichi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sasakure \\(mogunonbi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@satsuki \\(miicat\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@satsuya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sawararado",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@say hana",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@say_hana",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@saya \\(mychristian2\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sayoko \\(sayosny2\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@scottie \\(phantom2\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@seapall",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@secretfj520",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@segami",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@semi \\(p-poco\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@senano-yu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sencha \\(senchat\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@senmu \\(senmudayo\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@senri gan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sentter",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@seorang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@serafleur",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sha2mo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shabana may",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shei99",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sheya tin",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shia job",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shiba \\(s hi ba \\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shiej007",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shijiubashuazi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shim 46",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shimouki izui",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shiomi \\(lowrise\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shion \\(mirudakemann\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shirone \\(coxo ii\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shisantian",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shisoneri",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sho \\(sho lwlw\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shouka \\(ly880217\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shugao",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shuri \\(84k\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@shycocoa",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@si \\(wooupp\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sixii",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@siyer",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@skkc 128",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@skoll world",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@smoke \\(flyx21\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@smusmuye",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@soleil \\(soleilmtfbwy03\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@solipsist",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@somehira katsu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sona \\(lnjixn\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@songchuan li",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@songjikyo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@soono \\(rlagpfl\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@soraneko hino",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@soresaki",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sorrowny",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@souly",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sousou \\(sousouworks\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@soyoong jun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@spindle \\(aidenr0\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@srpzk",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@srro yo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ssssecret49",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@stu dts",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@suda ayaka",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sugi87",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sukja",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sul \\( 20sub\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@suou \\(sdurorhr\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@suzukasuraimu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@suzumi \\(ccroquette\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@sweetonedollar",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@swkl:d",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@syokuuuuuuuuumura",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@syooooyoooo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@taa \\(acid\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tabi \\(tabisumika\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tahra",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@taiki \\(luster\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@takahashi tetsuya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@takatsuki ichi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@take \\(illustrator\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tako \\(plastic protein\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@takubon",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tamitami",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tamomoko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tanyaf2022",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@taowu \\(20809\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@taro-k",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@task \\(s task80\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tatatsu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tatejima uri",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@temu \\(tem27\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@temu \\(temp mumu\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tenobe",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tidsean",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@timbougami",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tinker bell",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tinker bell \\(pixiv 10956015\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tira 27",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tmt",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@toaruocha",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@toasu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@toinana",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tokiwata soul",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@toktin zq",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tokuura",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tonbippo08",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@torano",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@torinari \\(dtvisu\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@toto \\(caaaaarrot\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@toyoda izumi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tracyton",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tsubonari",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tsuchi \\(sh spica1\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tsugutoku",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tsukii \\(t s u k i i\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tsune \\(tune\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ttkaki",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tunapon01",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tuzhate",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@tyakomes",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@u tnmn",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@u u zan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@uenomigi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@umehara sei",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@umemaro \\(siona0908\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@umie \\(iowae\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@umishima senbon",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@urec",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@urkt 10",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@usashiro mani",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@utsuhostoria",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@uwon",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@uyama hajime",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@vardan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@vinne",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@void 0",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@walluka",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@wang-xi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@watanuki \\(enu\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@weri",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@wu tang qishui zhuanying dian",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@wushier",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xi xeong",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xia \\(ryugo\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xian qishui",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xianchong shi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xiaobanbei milk",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xiaojiaju",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xiaoluo xl",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xiaoshou xiansheng",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xilmo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xiongshouji",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xoxzxox",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xssh",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@xzu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yakousei a",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yalmyu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yamabuki \\(yusuraume\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yamamomo \\(plank\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yamazaki tsukune",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yan kodiac",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yanyan \\(shinken gomi\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yao liao wang",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yaoyao \\(yoyo27456335489\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yaruyan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yasato",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yaungpeng",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yaya hiyayaka",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ye jji",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yeej chan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yeono0",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yeonwa",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yeurei",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@ying yi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yo na",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yo-ba yo",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yoggi \\(stretchmen\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yogisya",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yolanda",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yomiya sateko",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yonchan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yonemuro",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yonezu kenshi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yoovora",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yoshida seiji",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yoshioka_\\(haco\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yotsuyu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yu-y \\(824412\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yue \\(memento1113\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yueko \\(jiayue wu\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuihira asu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuio58ok",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuji \\(fantasia\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yukoring",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yumenouchi chiharu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuming li",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yumu \\(8181018\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yun \\(dl2n5c7kbh8ihcx\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yunimaru",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yunouou10",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yusha m",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yutsu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuu \\(higashi no penguin\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuuki \\(irodo rhythm\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuuki rika",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuusuke-kun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuyumu",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuzuriha \\(nx e78\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@yuzuyomogi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@z3zz4",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zadun",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zannen na hito",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zeniyan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zenmaibook",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zeradok",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zerotabi1210",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zhanzhan lan",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zheshe jing",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zhibuji loom",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zhili xingzou",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zhiyan li",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zinbei",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zombie ke",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zuizi",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zutsuyaku",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zutto \\(dfvn7377\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zygocactus",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zzom b",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@zzz \\(orchid-dale\\)",
+      "status": "暂缓—待头部画师信息整合"
+    },
+    {
+      "tag": "@loish",
+      "status": "自核心库移出（2026-12-27）：Danbooru artist 帖数 47，低于收录门槛（低档≤71/中档≤139），Mooshie/thetacursed/animadex/joedeng 均无 Anima 样本源；未来 crawl 达标可回迁"
+    },
+    {
+      "tag": "@takumi wada",
+      "status": "自核心库移出（2026-12-27）：Danbooru artist 帖数 104，低于收录门槛（低档≤71/中档≤139），Mooshie/thetacursed/animadex/joedeng 均无 Anima 样本源；未来 crawl 达标可回迁"
+    },
+    {
+      "tag": "@nanmokaken",
+      "status": "自核心库移出（2026-12-27）：Danbooru artist 帖数 37，低于收录门槛（低档≤71/中档≤139），Mooshie/thetacursed/animadex/joedeng 均无 Anima 样本源；未来 crawl 达标可回迁"
+    },
+    {
+      "tag": "@yuho kim",
+      "status": "自核心库移出（2026-12-27）：Danbooru artist 帖数 36，低于收录门槛（低档≤71/中档≤139），Mooshie/thetacursed/animadex/joedeng 均无 Anima 样本源；未来 crawl 达标可回迁"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "note": "头部画师轻标注（2026-12-28 维护者批准）：顶流/百搭/IP主美三标记与 tier（theta体量档）正交，每条须留一行可查证 reason；种子来自 tier_manual_overrides（24条人工uplift）、name_zh天花板名号、uploads原T2通用底色表与现存usage_notes，不新造判断。增补须符合对应类核对依据（公开地位/官方代表作、底色定位、官方credit），分钟级录入，不恢复指纹散文生产。",
+  "generatedOn": "2026-12-28",
+  "vocab": [
+    "顶流",
+    "百搭",
+    "IP主美"
+  ],
+  "marks": {
+    "@yoneyama mai": {
+      "marks": [
+        "顶流",
+        "IP主美"
+      ],
+      "reason": "EVA官方漫画家，独特性7.58，theta体量299为索引偏差（旧T0保T0）"
+    },
+    "@wlop": {
+      "marks": [
+        "顶流"
+      ],
+      "reason": "全球级插画师，theta体量367低估（旧T0保T0）"
+    },
+    "@kim hyung tae": {
+      "marks": [
+        "顶流",
+        "IP主美"
+      ],
+      "reason": "Stellar Blade美术总监，韩系传奇插画家（旧T0保T0）"
+    },
+    "@terada tera": {
+      "marks": [
+        "顶流"
+      ],
+      "reason": "资深插画家，独特性14.59居全库最高梯队（旧T0保T0）"
+    },
+    "@tony taka": {
+      "marks": [
+        "顶流"
+      ],
+      "reason": "老牌一线插画家，公式T1独特性2.6未过T0门槛，旧T0保T0"
+    },
+    "@mika pikazo": {
+      "marks": [
+        "顶流",
+        "IP主美"
+      ],
+      "reason": "Vocaloid官方代表画师（旧T0保T0）"
+    },
+    "@guweiz": {
+      "marks": [
+        "顶流"
+      ],
+      "reason": "一线插画师（旧T0保T0）"
+    },
+    "@fuzichoco": {
+      "marks": [
+        "顶流",
+        "IP主美"
+      ],
+      "reason": "宝可梦卡牌官方画师（旧T0保T0）"
+    },
+    "@rariatto \\(ganguri\\)": {
+      "marks": [
+        "顶流"
+      ],
+      "reason": "库内像素风格唯一标杆，公式T1体量2473差一步，旧T0保T0"
+    },
+    "@slugbox": {
+      "marks": [
+        "顶流"
+      ],
+      "reason": "欧美一线插画家，独特性8.25（旧T0保T0）"
+    },
+    "@ixy": {
+      "marks": [
+        "顶流"
+      ],
+      "reason": "库内名号'夸张动态天花板'，现行公式T0"
+    },
+    "@qys3": {
+      "marks": [
+        "顶流"
+      ],
+      "reason": "库内名号'国风唯美天花板'，旧T0保底T1（公式T3，体量585/独特性3.24）"
+    },
+    "@sakimichan": {
+      "marks": [
+        "顶流"
+      ],
+      "reason": "欧美主场画师，库内名号'欧美写实二次元天花板'，旧T0保底T1"
+    },
+    "@ciloranko": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：极其干净通透，最强通用底色、百搭不崩（现行theta体量216/T3）"
+    },
+    "@ningen mame": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：忧郁油画质感、彩色勾线，复杂服饰刻画与氛围营造"
+    },
+    "@quasarcake": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：万金油底色，不喧宾夺主，适合复杂设定组合"
+    },
+    "@rella": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：极致灵动光彩，最顶级光影调和剂"
+    },
+    "@0 \\(znanimo\\)": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：极致细腻背景，高赞唯美底色"
+    },
+    "@buchi \\(qooo003\\)": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：二次元清新厚涂，原神/星铁高质量商稿质感"
+    },
+    "@anmi": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：最稳健的日系唯美校园与明亮日常底座"
+    },
+    "@hiten \\(hitenkei\\)": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：正统日系唯美，适合提升画面情绪感和柔和度"
+    },
+    "@qingfeng canying": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：高质量商稿风，美少女/萌系厚涂化升级底色"
+    },
+    "@tianliang duohe fangdongye": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：极致清新通透，纯粹二次元底色"
+    },
+    "@wanke": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：极其清爽结构，现代机能/潮服/制服底色"
+    },
+    "@lpip": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：清新甜美日常，韩系清透、五官灵动底色"
+    },
+    "@miv4t": {
+      "marks": [
+        "百搭"
+      ],
+      "reason": "原T2通用底色表：稳固结构厚涂，高质量商稿底座"
+    },
+    "@akutami gege": {
+      "marks": [
+        "IP主美"
+      ],
+      "reason": "咒术回战原作者，无volume_raw、旧T1保底T2"
+    },
+    "@hamazi aki": {
+      "marks": [
+        "IP主美"
+      ],
+      "reason": "孤独摇滚原作者，无volume_raw、旧T1保底T2"
+    },
+    "@kei \\(keigarou\\)": {
+      "marks": [
+        "IP主美"
+      ],
+      "reason": "Vocaloid代表画师，无volume_raw、旧T1保底T2"
+    },
+    "@kishida mel": {
+      "marks": [
+        "IP主美"
+      ],
+      "reason": "炼金工房系列主画师，无volume_raw人工定T1"
+    },
+    "@namie-kun": {
+      "marks": [
+        "IP主美"
+      ],
+      "reason": "明日方舟设计，无volume_raw、旧T1保底T2"
+    },
+    "@wada arco": {
+      "marks": [
+        "IP主美"
+      ],
+      "reason": "FGO角色设计，无volume_raw、旧T1保底T2"
+    },
+    "@zun \\(artist\\)": {
+      "marks": [
+        "IP主美"
+      ],
+      "reason": "东方Project创作者，无volume_raw人工定T1"
+    }
+  }
+}

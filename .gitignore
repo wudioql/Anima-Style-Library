@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.workbuddy/
+.trae/
+
+# process dirs are local-only since 2026-12-28 cleanup (see handoff)
+/backups/
+/audit-out/
+/history/
+/evidence/

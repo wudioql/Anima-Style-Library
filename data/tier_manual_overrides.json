@@ -1,0 +1,102 @@
+{
+  "note": "tier人工uplift（只升不降）：tag -> {tier, reason}。校验器复算公式（T0: volume>=2500且uniqueness>3.77; T1: >=1500; T2: >=800; 其余T3，无volume_raw同T3）后与本表取较优者比对存储值；override不再优于公式时校验器报错须清理。规范见docs/fingerprint_guide.md。",
+  "generatedOn": "2026-12-27",
+  "overrides": {
+    "@yoneyama mai": {
+      "tier": "T0",
+      "reason": "旧T0保T0：EVA官方漫画家，独特性7.58，theta体量299为索引偏差"
+    },
+    "@wlop": {
+      "tier": "T0",
+      "reason": "旧T0保T0：全球级插画师，theta体量367低估"
+    },
+    "@kim hyung tae": {
+      "tier": "T0",
+      "reason": "旧T0保T0：Stellar Blade美术总监，韩系传奇插画家"
+    },
+    "@terada tera": {
+      "tier": "T0",
+      "reason": "旧T0保T0：资深插画家，独特性14.59居全库最高梯队"
+    },
+    "@tony taka": {
+      "tier": "T0",
+      "reason": "旧T0保T0：老牌一线插画家（公式T1，独特性2.6未过T0门槛）"
+    },
+    "@mika pikazo": {
+      "tier": "T0",
+      "reason": "旧T0保T0：Vocaloid官方代表画师"
+    },
+    "@guweiz": {
+      "tier": "T0",
+      "reason": "旧T0保T0：一线插画师"
+    },
+    "@fuzichoco": {
+      "tier": "T0",
+      "reason": "旧T0保T0：宝可梦卡牌官方画师"
+    },
+    "@rariatto \\(ganguri\\)": {
+      "tier": "T0",
+      "reason": "旧T0保T0：库内像素风格唯一标杆（公式T1，体量2473差一步）"
+    },
+    "@slugbox": {
+      "tier": "T0",
+      "reason": "旧T0保T0：欧美一线插画家，独特性8.25"
+    },
+    "@rj \\(lingshih10\\)": {
+      "tier": "T1",
+      "reason": "旧T0保底T1：genshin同人画师，Danbooru仅122帖训练信号弱，不保T0"
+    },
+    "@qys3": {
+      "tier": "T1",
+      "reason": "旧T0保底T1：公式T3（体量585/独特性3.24），依据不足以保T0"
+    },
+    "@hetza \\(hellshock\\)": {
+      "tier": "T1",
+      "reason": "旧T0保底T1：中坚画师"
+    },
+    "@momoko \\(momopoco\\)": {
+      "tier": "T1",
+      "reason": "旧T0保底T1：VTuber圈一线画师，独特性偏低"
+    },
+    "@sakimichan": {
+      "tier": "T1",
+      "reason": "旧T0保底T1：欧美主场画师"
+    },
+    "@zun \\(artist\\)": {
+      "tier": "T1",
+      "reason": "东方Project创作者，无volume_raw人工定T1"
+    },
+    "@kishida mel": {
+      "tier": "T1",
+      "reason": "炼金工房系列主画师，无volume_raw人工定T1"
+    },
+    "@wada arco": {
+      "tier": "T2",
+      "reason": "FGO角色设计，无volume_raw（旧T1）保底T2"
+    },
+    "@bunbun": {
+      "tier": "T2",
+      "reason": "SAO原作画家，无volume_raw（旧T1）保底T2"
+    },
+    "@akutami gege": {
+      "tier": "T2",
+      "reason": "咒术回战原作者，无volume_raw（旧T1）保底T2"
+    },
+    "@namie-kun": {
+      "tier": "T2",
+      "reason": "明日方舟设计，无volume_raw（旧T1）保底T2"
+    },
+    "@hamazi aki": {
+      "tier": "T2",
+      "reason": "孤独摇滚原作者，无volume_raw（旧T1）保底T2"
+    },
+    "@kei \\(keigarou\\)": {
+      "tier": "T2",
+      "reason": "Vocaloid代表画师，无volume_raw（旧T1）保底T2"
+    },
+    "@hiten \\(hitenkei\\)": {
+      "tier": "T2",
+      "reason": "旧T2保底，无volume_raw"
+    }
+  }
+}

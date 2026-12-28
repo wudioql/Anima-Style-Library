@@ -1,0 +1,24 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile scripts
+        run: python3 -m py_compile scripts/*.py tests/*.py
+      - name: Rebuild derived files and validate (semantic + sync)
+        run: python3 scripts/validate_library.py --rebuild
+      - name: Derived files must match --rebuild output
+        run: git diff --exit-code
+      - name: Read-only validation must also pass
+        run: python3 scripts/validate_library.py
+      - name: Unit and search-bench tests
+        run: python3 -m unittest discover -s tests -v
