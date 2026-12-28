@@ -1,0 +1,200 @@
+{
+  "version": 2,
+  "releasePrefix": "20260425_anima_all_artists",
+  "imageBaseUrl": "https://cdn.mooshieblob.com",
+  "shardScheme": "first-char-slug-v1",
+  "artistCount": 42197,
+  "artistsWithImage": 42197,
+  "shards": [
+    {
+      "bucket": "0",
+      "count": 58,
+      "path": "shards/0.json"
+    },
+    {
+      "bucket": "1",
+      "count": 95,
+      "path": "shards/1.json"
+    },
+    {
+      "bucket": "2",
+      "count": 72,
+      "path": "shards/2.json"
+    },
+    {
+      "bucket": "3",
+      "count": 54,
+      "path": "shards/3.json"
+    },
+    {
+      "bucket": "4",
+      "count": 45,
+      "path": "shards/4.json"
+    },
+    {
+      "bucket": "5",
+      "count": 30,
+      "path": "shards/5.json"
+    },
+    {
+      "bucket": "6",
+      "count": 20,
+      "path": "shards/6.json"
+    },
+    {
+      "bucket": "7",
+      "count": 56,
+      "path": "shards/7.json"
+    },
+    {
+      "bucket": "8",
+      "count": 24,
+      "path": "shards/8.json"
+    },
+    {
+      "bucket": "9",
+      "count": 38,
+      "path": "shards/9.json"
+    },
+    {
+      "bucket": "_",
+      "count": 1,
+      "path": "shards/_.json"
+    },
+    {
+      "bucket": "a",
+      "count": 2814,
+      "path": "shards/a.json"
+    },
+    {
+      "bucket": "b",
+      "count": 1113,
+      "path": "shards/b.json"
+    },
+    {
+      "bucket": "c",
+      "count": 1511,
+      "path": "shards/c.json"
+    },
+    {
+      "bucket": "d",
+      "count": 1219,
+      "path": "shards/d.json"
+    },
+    {
+      "bucket": "e",
+      "count": 848,
+      "path": "shards/e.json"
+    },
+    {
+      "bucket": "f",
+      "count": 952,
+      "path": "shards/f.json"
+    },
+    {
+      "bucket": "g",
+      "count": 1083,
+      "path": "shards/g.json"
+    },
+    {
+      "bucket": "h",
+      "count": 2490,
+      "path": "shards/h.json"
+    },
+    {
+      "bucket": "i",
+      "count": 1203,
+      "path": "shards/i.json"
+    },
+    {
+      "bucket": "j",
+      "count": 713,
+      "path": "shards/j.json"
+    },
+    {
+      "bucket": "k",
+      "count": 4286,
+      "path": "shards/k.json"
+    },
+    {
+      "bucket": "l",
+      "count": 935,
+      "path": "shards/l.json"
+    },
+    {
+      "bucket": "m",
+      "count": 4165,
+      "path": "shards/m.json"
+    },
+    {
+      "bucket": "n",
+      "count": 2528,
+      "path": "shards/n.json"
+    },
+    {
+      "bucket": "o",
+      "count": 1088,
+      "path": "shards/o.json"
+    },
+    {
+      "bucket": "p",
+      "count": 1286,
+      "path": "shards/p.json"
+    },
+    {
+      "bucket": "q",
+      "count": 141,
+      "path": "shards/q.json"
+    },
+    {
+      "bucket": "r",
+      "count": 1734,
+      "path": "shards/r.json"
+    },
+    {
+      "bucket": "s",
+      "count": 4426,
+      "path": "shards/s.json"
+    },
+    {
+      "bucket": "t",
+      "count": 2743,
+      "path": "shards/t.json"
+    },
+    {
+      "bucket": "u",
+      "count": 771,
+      "path": "shards/u.json"
+    },
+    {
+      "bucket": "v",
+      "count": 257,
+      "path": "shards/v.json"
+    },
+    {
+      "bucket": "w",
+      "count": 612,
+      "path": "shards/w.json"
+    },
+    {
+      "bucket": "x",
+      "count": 223,
+      "path": "shards/x.json"
+    },
+    {
+      "bucket": "y",
+      "count": 2027,
+      "path": "shards/y.json"
+    },
+    {
+      "bucket": "z",
+      "count": 528,
+      "path": "shards/z.json"
+    }
+  ],
+  "searchIndex": {
+    "path": "search.json",
+    "entries": 42197
+  },
+  "generatedAt": "2026-06-16T06:23:52.660127+00:00"
+}

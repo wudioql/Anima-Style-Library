@@ -1,0 +1,345 @@
+{
+  "source": "Danbooru tag pages fetched with fetch_page during manual review",
+  "note": "Counts and categories are a point-in-time source check, not automatic merge instructions.",
+  "records": [
+    {
+      "danbooruTag": "loish",
+      "count": 47,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/loish"
+    },
+    {
+      "danbooruTag": "wada_aruko",
+      "count": 0,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/wada_aruko"
+    },
+    {
+      "danbooruTag": "namie",
+      "count": 10,
+      "category": "Character",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/namie"
+    },
+    {
+      "danbooruTag": "doppel",
+      "count": 0,
+      "category": "Artist",
+      "deprecated": true,
+      "url": "https://danbooru.donmai.us/tags/doppel"
+    },
+    {
+      "danbooruTag": "iscream",
+      "count": 1,
+      "category": "Character",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/iscream"
+    },
+    {
+      "danbooruTag": "kishidamel",
+      "count": 0,
+      "category": "General",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/kishidamel"
+    },
+    {
+      "danbooruTag": "zun",
+      "count": 339,
+      "category": "Character",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/zun"
+    },
+    {
+      "danbooruTag": "ufotable",
+      "count": 166,
+      "category": "Copyright",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/ufotable"
+    },
+    {
+      "danbooruTag": "gege_akutami",
+      "count": 0,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/gege_akutami"
+    },
+    {
+      "danbooruTag": "abec",
+      "count": 0,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/abec"
+    },
+    {
+      "danbooruTag": "hamaji_aki",
+      "count": 0,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/hamaji_aki"
+    },
+    {
+      "danbooruTag": "kei",
+      "count": 0,
+      "category": "Artist",
+      "deprecated": true,
+      "url": "https://danbooru.donmai.us/tags/kei"
+    },
+    {
+      "danbooruTag": "hiten",
+      "count": 0,
+      "category": "Character",
+      "deprecated": true,
+      "url": "https://danbooru.donmai.us/tags/hiten"
+    },
+    {
+      "danbooruTag": "torino",
+      "count": 1,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/torino"
+    },
+    {
+      "danbooruTag": "criin",
+      "count": 418,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/criin"
+    },
+    {
+      "danbooruTag": "nanmokaken",
+      "count": 37,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/nanmokaken"
+    },
+    {
+      "danbooruTag": "madjian",
+      "count": 0,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/madjian"
+    },
+    {
+      "danbooruTag": "yuho_kim",
+      "count": 36,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/yuho_kim"
+    },
+    {
+      "danbooruTag": "starshadowmagic",
+      "count": 0,
+      "category": "General",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/starshadowmagic"
+    },
+    {
+      "danbooruTag": "oyari_ashito",
+      "count": 1210,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/oyari_ashito"
+    },
+    {
+      "danbooruTag": "ooyari_ashito",
+      "count": 0,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/ooyari_ashito"
+    },
+    {
+      "danbooruTag": "wada_arco",
+      "count": 1057,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/wada_arco"
+    },
+    {
+      "danbooruTag": "doppel_(bonnypir)",
+      "count": 388,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/doppel_%28bonnypir%29"
+    },
+    {
+      "danbooruTag": "kishida_mel",
+      "count": 1313,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/kishida_mel"
+    },
+    {
+      "danbooruTag": "akutami_gege",
+      "count": 53,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/akutami_gege"
+    },
+    {
+      "danbooruTag": "abae",
+      "count": 51,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/abae"
+    },
+    {
+      "danbooruTag": "akabeco",
+      "count": 52,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/akabeco"
+    },
+    {
+      "danbooruTag": "hamazi_aki",
+      "count": 118,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/hamazi_aki"
+    },
+    {
+      "danbooruTag": "kei_(keigarou)",
+      "count": 669,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/kei_%28keigarou%29"
+    },
+    {
+      "danbooruTag": "kei_(soundcross)",
+      "count": 507,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/kei_%28soundcross%29"
+    },
+    {
+      "danbooruTag": "kei_(bekei)",
+      "count": 274,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/kei_%28bekei%29"
+    },
+    {
+      "danbooruTag": "hiten_(hitenkei)",
+      "count": 946,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/hiten_%28hitenkei%29"
+    },
+    {
+      "danbooruTag": "majiang",
+      "count": 195,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/majiang"
+    },
+    {
+      "danbooruTag": "mardjan",
+      "count": 145,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/mardjan"
+    },
+    {
+      "danbooruTag": "zimajiang",
+      "count": 95,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/zimajiang"
+    },
+    {
+      "danbooruTag": "konoshige_(ryuun)",
+      "count": 2253,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/konoshige_%28ryuun%29"
+    },
+    {
+      "danbooruTag": "starshadowmagician",
+      "count": 1081,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/starshadowmagician"
+    },
+    {
+      "danbooruTag": "neco",
+      "count": 506,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/neco"
+    },
+    {
+      "danbooruTag": "necojishi",
+      "count": 88,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/necojishi"
+    },
+    {
+      "danbooruTag": "necomi",
+      "count": 644,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/necomi"
+    },
+    {
+      "danbooruTag": "blade_(galaxist)",
+      "count": 3228,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/blade_%28galaxist%29"
+    },
+    {
+      "danbooruTag": "dagasi",
+      "count": 2915,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/dagasi"
+    },
+    {
+      "danbooruTag": "yohane",
+      "count": 4312,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/yohane"
+    },
+    {
+      "danbooruTag": "namie-kun",
+      "count": 624,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/namie-kun"
+    },
+    {
+      "danbooruTag": "namanie",
+      "count": 146,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/namanie"
+    },
+    {
+      "danbooruTag": "nicecream",
+      "count": 84,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/nicecream"
+    },
+    {
+      "danbooruTag": "criin_(659503)",
+      "count": 0,
+      "category": "Artist",
+      "deprecated": false,
+      "url": "https://danbooru.donmai.us/tags/criin_%28659503%29"
+    }
+  ],
+  "fetchErrors": [
+    {
+      "danbooruTag": "wada_takumi",
+      "note": "fetch_page failed; no count/category inferred"
+    },
+    {
+      "danbooruTag": "konoshige_(ronopu)",
+      "note": "fetch_page failed; no count/category inferred"
+    }
+  ]
+}

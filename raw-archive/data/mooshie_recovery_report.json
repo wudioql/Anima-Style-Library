@@ -1,0 +1,179 @@
+{
+  "sourceManifest": "mooshie_manifest.json",
+  "sourceRelease": "20260425_anima_all_artists",
+  "sourceManifestSha256": "c70303d9e89b38642467c93eefeb6dd2f5650bb46557a62900c1b50580e8f379",
+  "sourceSearchSha256": "8e4bbc0c0eeea32f156a66759a1a7bf3cf91e8a8163baa1665378d656ef64c60",
+  "sourceShardFiles": 37,
+  "declaredShardEntries": 42189,
+  "uniqueShardSlugs": 42189,
+  "searchTagRows": 42197,
+  "searchUniqueSlugs": 42189,
+  "searchUniqueTags": 42197,
+  "combinedTagEntries": 42197,
+  "recoveredRows": [
+    {
+      "key": "m_m__tag_8cd2f2f51100",
+      "slug": "m_m",
+      "tag": "@m&m",
+      "reason": "slug_collision",
+      "imageId": "m_m-8cd2f2f511-p1",
+      "variantCount": 2
+    },
+    {
+      "key": "nonono_mino__tag_cb8ec7aac135",
+      "slug": "nonono_mino",
+      "tag": "@nonono_(mino)",
+      "reason": "slug_collision",
+      "imageId": "nonono_mino-cb8ec7aac1-p1",
+      "variantCount": 2
+    },
+    {
+      "key": "__tag_0aa48143a029",
+      "slug": "",
+      "tag": "@@@@",
+      "reason": "slug_collision",
+      "imageId": "-0aa48143a0-p1",
+      "variantCount": 2
+    },
+    {
+      "key": "kishida_shiki__tag_19fe65228e67",
+      "slug": "kishida_shiki",
+      "tag": "@kishida-shiki",
+      "reason": "slug_collision",
+      "imageId": "kishida_shiki-19fe65228e-p1",
+      "variantCount": 2
+    },
+    {
+      "key": "t_k__tag_26f0fa0ebdf7",
+      "slug": "t_k",
+      "tag": "@t=k",
+      "reason": "slug_collision",
+      "imageId": "t_k-26f0fa0ebd-p1",
+      "variantCount": 2
+    },
+    {
+      "key": "ryuu__tag_f7a73cfb7233",
+      "slug": "ryuu",
+      "tag": "@ryuu",
+      "reason": "slug_collision",
+      "imageId": "ryuu-f7a73cfb72-p1",
+      "variantCount": 2
+    },
+    {
+      "key": "lin__tag_b08aa4f3a781",
+      "slug": "lin",
+      "tag": "@lin",
+      "reason": "slug_collision",
+      "imageId": "lin-b08aa4f3a7-p1",
+      "variantCount": 2
+    },
+    {
+      "key": "channel_caststation__tag_c5036e6bb4a3",
+      "slug": "channel_caststation",
+      "tag": "@channel_(_caststation)",
+      "reason": "slug_collision",
+      "imageId": "channel_caststation-c5036e6bb4-p1",
+      "variantCount": 2
+    }
+  ],
+  "duplicateSlugGroups": [
+    {
+      "slug": "m_m",
+      "searchTags": [
+        "@m&m",
+        "@m.m"
+      ],
+      "shardTag": "@m.m",
+      "recoveredTags": [
+        "@m&m"
+      ]
+    },
+    {
+      "slug": "ryuu",
+      "searchTags": [
+        "@ryuu.",
+        "@ryuu"
+      ],
+      "shardTag": "@ryuu.",
+      "recoveredTags": [
+        "@ryuu"
+      ]
+    },
+    {
+      "slug": "nonono_mino",
+      "searchTags": [
+        "@nonono_(mino)",
+        "@nonono_mino"
+      ],
+      "shardTag": "@nonono_mino",
+      "recoveredTags": [
+        "@nonono_(mino)"
+      ]
+    },
+    {
+      "slug": "",
+      "searchTags": [
+        "@@@@",
+        "@[]"
+      ],
+      "shardTag": "@[]",
+      "recoveredTags": [
+        "@@@@"
+      ]
+    },
+    {
+      "slug": "kishida_shiki",
+      "searchTags": [
+        "@kishida_shiki",
+        "@kishida-shiki"
+      ],
+      "shardTag": "@kishida_shiki",
+      "recoveredTags": [
+        "@kishida-shiki"
+      ]
+    },
+    {
+      "slug": "lin",
+      "searchTags": [
+        "@lin+",
+        "@lin"
+      ],
+      "shardTag": "@lin+",
+      "recoveredTags": [
+        "@lin"
+      ]
+    },
+    {
+      "slug": "t_k",
+      "searchTags": [
+        "@t=k",
+        "@t_k"
+      ],
+      "shardTag": "@t_k",
+      "recoveredTags": [
+        "@t=k"
+      ]
+    },
+    {
+      "slug": "channel_caststation",
+      "searchTags": [
+        "@channel_(caststation)",
+        "@channel_(_caststation)"
+      ],
+      "shardTag": "@channel_(caststation)",
+      "recoveredTags": [
+        "@channel_(_caststation)"
+      ]
+    }
+  ],
+  "validation": {
+    "allOrdinaryShardEntriesPreserved": true,
+    "allSearchTagsRepresented": true,
+    "searchFieldsReconciled": true,
+    "imageVariantCountsReconciled": true,
+    "imageUrlAndObjectKeyPatternChecked": true,
+    "httpImageDownloads": "not performed by this script; only URL structure was checked"
+  },
+  "outputSha256": "e5fcdc80def755801e486b8fcf6d3c707f32949ddecd4c05b75b21414c8d1a8c",
+  "note": "Shard maps are keyed by slug and contain 42,189 unique slugs. search.json contains 42,197 distinct tag rows. Eight rows share a slug with another tag and are recovered from search metadata plus the public image URL pattern; they are not represented as original shard records."
+}
