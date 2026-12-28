@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#FAFAF9">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAFAF9">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131312">
 <title>Anima 视觉风格库</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,9 +18,11 @@
     --serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
     --sans:-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
     --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --imgbg:#ECEAE3;--line-strong:#CFCCC2;--shadow:rgba(27,27,24,.09);--vers-bg:#E3EFE3;--vers-fg:#2F5233;--ip-bg:#E8EBF2;--ip-fg:#33415E;--pend-bg:#FBF3E2;--pend-fg:#8A5A13;--accent-text:#9E3220;
   }
+  @media (prefers-color-scheme:dark){:root{--bg:#131312;--surface:#1C1C1B;--ink:#ECECE6;--ink2:#C4C4BC;--muted:#9A978E;--line:#2C2C29;--line2:#262624;--seg:#262624;--accent:#C8502F;--accent-dark:#D95F3F;--accent-text:#F2A488;--accent-tint:#38231B;--imgbg:#232320;--line-strong:#3E3E3A;--shadow:rgba(0,0,0,.5);--vers-bg:#22301F;--vers-fg:#A9CF9F;--ip-bg:#232B3D;--ip-fg:#AEC0E4;--pend-bg:#352D12;--pend-fg:#E3C26E}}
   *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-padding-top:196px}
+  html{scroll-padding-top:150px}
   body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;font-size:14px}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
   .skip{position:absolute;left:12px;top:-48px;z-index:200;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;font-size:13px;text-decoration:none;transition:top .15s}
@@ -42,7 +45,7 @@
   .row:last-child{margin-bottom:2px}
   .lab{font-size:12.5px;font-weight:600;color:var(--muted);min-width:54px}
   .searchwrap{position:relative;flex:1;min-width:240px}
-  .searchwrap:focus-within{border-color:var(--ink);box-shadow:0 0 0 3px rgba(190,62,36,.22)}
+  .searchwrap:focus-within{border-color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 28%,transparent)}
   #q{width:100%;padding:10px 44px 10px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit;background:var(--surface);color:var(--ink)}
   #q:focus{outline:none}
   .searchwrap kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;background:var(--bg);pointer-events:none}
@@ -62,25 +65,29 @@
   .src .n{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
   .clearbtn{margin-left:auto;font-size:13px;min-height:34px;padding:5px 14px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink2);cursor:pointer;font-weight:600;transition:border-color .15s,color .15s}
   .clearbtn:hover{border-color:var(--ink);color:var(--ink)}
+  .filtertoggle{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:13px;min-height:34px;padding:5px 14px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink2);cursor:pointer;font-weight:600;transition:border-color .15s,color .15s}
+  .filtertoggle:hover{border-color:var(--ink);color:var(--ink)}
+  .filtertoggle .cnt{background:var(--accent);color:#fff;border-radius:9px;padding:0 7px;font-size:11px;font-weight:700;font-variant-numeric:tabular-nums}
+  #filterpanel[hidden]{display:none}
   /* sections + grid */
   main{max-width:1640px;margin:0 auto}
-  .sec{padding:26px 28px 0;font-family:var(--serif);font-weight:700;font-size:21px;scroll-margin-top:196px;text-wrap:balance}
+  .sec{padding:26px 28px 0;font-family:var(--serif);font-weight:700;font-size:21px;scroll-margin-top:150px;text-wrap:balance}
   .sec .cnt{font-family:var(--sans);color:var(--muted);font-weight:400;font-size:13px;margin-left:8px;font-variant-numeric:tabular-nums}
   .sec .risk{font-family:var(--sans);font-size:12.5px;color:var(--muted);font-weight:400;margin-left:12px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding:14px 28px 6px}
   /* specimen card */
   .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;overflow:hidden;content-visibility:auto;contain-intrinsic-size:auto 560px;transition:border-color .18s,box-shadow .18s}
-  .card:hover{border-color:#CFCCC2;box-shadow:0 10px 28px rgba(27,27,24,.09)}
+  .card:hover{border-color:var(--line-strong);box-shadow:0 10px 28px var(--shadow)}
   .chead{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:13px 16px 0}
   .tag{font-family:var(--mono);font-weight:700;font-size:15px;word-break:break-all;flex:1 1 auto;min-width:0;margin-right:2px}
-  .bdg{font-size:11px;line-height:1.5;padding:1px 8px;border-radius:9px;background:var(--accent-tint);color:var(--accent-dark);white-space:nowrap;font-weight:600}
+  .bdg{font-size:11px;line-height:1.5;padding:1px 8px;border-radius:9px;background:var(--accent-tint);color:var(--accent-text);white-space:nowrap;font-weight:600}
   .bdg.layer{background:var(--seg);color:var(--ink2)}
-  .bdg.pend{background:#FBF3E2;color:#8A5A13}
+  .bdg.pend{background:var(--pend-bg);color:var(--pend-fg)}
   .bdg.t0{background:var(--ink);color:#fff}
   .bdg.t1{border:1px solid var(--ink);color:var(--ink);background:var(--surface)}
   .bdg.h-top{background:var(--accent);color:#fff}
-  .bdg.h-vers{background:#E3EFE3;color:#2F5233}
-  .bdg.h-ip{background:#E8EBF2;color:#33415E}
+  .bdg.h-vers{background:var(--vers-bg);color:var(--vers-fg)}
+  .bdg.h-ip{background:var(--ip-bg);color:var(--ip-fg)}
   .cbody{padding:2px 16px 0}
   .nm{color:var(--ink2);font-size:13px;margin-top:3px}
   .nm .k{color:var(--muted);margin-right:4px}
@@ -92,7 +99,7 @@
   .dim{font-size:11.5px;background:var(--bg);border:1px solid var(--line);color:var(--ink2);border-radius:9px;padding:2px 8px;margin:8px 4px 0 0;display:inline-block}
   .imgs{display:grid;gap:3px;margin-top:11px;border-top:1px solid var(--line2);padding-top:3px}
   .imgs.c1{grid-template-columns:1fr}.imgs.c2{grid-template-columns:1fr 1fr}.imgs.c4{grid-template-columns:1fr 1fr}
-  .imgbtn{display:block;width:100%;padding:0;border:0;background:#ECEAE3;cursor:zoom-in;line-height:0}
+  .imgbtn{display:block;width:100%;padding:0;border:0;background:var(--imgbg);cursor:zoom-in;line-height:0}
   .imgbtn img{width:100%;height:210px;object-fit:cover;object-position:center 30%;display:block;transition:transform .25s}
   .imgs.c2 .imgbtn img,.imgs.c4 .imgbtn img{height:158px}
   .imgbtn:hover img{transform:scale(1.02)}
@@ -124,13 +131,18 @@
     .imgbtn:hover img{transform:none}
   }
   @media (max-width:640px){
-    header{padding:20px 18px 14px}
-    .bar{padding:10px 18px 8px}
-    .lab{min-width:0;width:100%}
+    header{padding:16px 18px 12px}
+    header h1{font-size:24px}
+    header .sub{font-size:12.5px;margin-top:5px}
+    header .stats{margin-top:10px;font-size:12px}
+    header .stats b{font-size:16px}
+    header .stats span{padding:0 10px}
+    .bar{padding:10px 16px 8px}
+    .lab{min-width:44px}
     .sec{padding:20px 18px 0}
     .grid{padding:12px 18px 4px;grid-template-columns:1fr}
-    html{scroll-padding-top:232px}
-    .sec{scroll-margin-top:232px}
+    html{scroll-padding-top:168px}
+    .sec{scroll-margin-top:168px}
   }
 </style>
 </head>
@@ -153,14 +165,14 @@
     </div>
     <span id="n" aria-live="polite"></span>
   </div>
-  <div class="row"><span class="lab" id="lab-layer">提示层</span><span id="layers" class="seg" role="group" aria-labelledby="lab-layer"></span></div>
-  <div class="row"><span class="note">堆叠规则：氛围软注入与 IP 硬覆写互斥；媒介滤镜同次生成最多 2 个；拼词顺序：质量词 → T6/T5 → @画师 → T7 → 内容；要笔触用「@画师 + IP 名」，要世界观强覆写才用 T6</div></div>
+  <div class="row"><span class="lab" id="lab-layer">提示层</span><span id="layers" class="seg" role="group" aria-labelledby="lab-layer"></span><button type="button" class="filtertoggle" id="filtertoggle" aria-expanded="true" aria-controls="filterpanel">筛选<span class="cnt" id="filtercount" hidden>0</span></button></div>
+  <div id="filterpanel"><div class="row"><span class="note">堆叠规则：氛围软注入与 IP 硬覆写互斥；媒介滤镜同次生成最多 2 个；拼词顺序：质量词 → T6/T5 → @画师 → T7 → 内容；要笔触用「@画师 + IP 名」，要世界观强覆写才用 T6</div>
   <div class="row"><span class="lab" id="lab-medium">画法</span><span id="d-medium" role="group" aria-labelledby="lab-medium"></span></div>
   <div class="row"><span class="lab" id="lab-tone">氛围</span><span id="d-tone" role="group" aria-labelledby="lab-tone"></span></div>
   <div class="row"><span class="lab" id="lab-head">头部</span><span id="d-head" role="group" aria-labelledby="lab-head"></span><span class="note">头部轻标注：顶流=先单抽试它，百搭=底色不喧宾，IP主美=官方味单抽</span></div>
   <div class="row"><span class="lab" id="lab-src">样本来源</span><span id="srcs" role="group" aria-labelledby="lab-src"></span> <label class="src"><input type="checkbox" id="copyesc" checked> 复制保留 \(\) 转义</label>
     <span class="note">默认仅 thetacursed（animadex 第二位，p1/p2 分开可选）；无该来源样本时显示提示不回退；不勾选任何来源则不显示图，不影响单元筛选</span>
-    <button type="button" class="clearbtn" id="clear">清除过滤</button></div>
+    <button type="button" class="clearbtn" id="clear">清除过滤</button></div></div>
   </div>
 </div>
 <main id="out" tabindex="-1" aria-label="条目列表"></main>
@@ -275,6 +287,7 @@ function render(){
   }
   if(cur!==null) h+="</div>";
   document.getElementById("out").innerHTML = h || '<div class="empty"><p>没有匹配的条目</p><div class="hint">试试减少筛选词，或清除过滤查看全部 '+UNITS.length+' 个条目。</div><button type="button" class="clearbtn" style="margin-left:0" onclick="location.search=\'\'">清除过滤</button></div>';
+  updateFilterBadge();
   syncURL();
 }
 function announce(m){ const el=document.getElementById("copylive"); if(el) el.textContent=m; }
@@ -344,12 +357,24 @@ function chips(id,axis){
     el.appendChild(b);
   });
 }
+function updateFilterBadge(){
+  const el=document.getElementById("filtercount"); if(!el) return;
+  const n=S.medium.size+S.tone.size+S.head.size;
+  el.textContent=n; el.hidden=n===0;
+}
+function setPanel(open){
+  const panel=document.getElementById("filterpanel"), tog=document.getElementById("filtertoggle");
+  if(!panel||!tog) return;
+  panel.hidden=!open; tog.setAttribute("aria-expanded", open?"true":"false");
+}
 (function init(){
   UNITS.forEach(hayOf);
   document.getElementById("stats").innerHTML =
     '<span>核心单元 <b>'+UNITS.length+'</b></span><span>画师 <b>'+UNITS.filter(u=>u.type==="artist").length+'</b></span><span>风格 <b>'+UNITS.filter(u=>u.type==="style").length+'</b></span>';
   tabs("layers",[["","全部层"],["artist","画师骨架"],["T5","氛围软注入"],["T6","IP 硬覆写"],["T7","媒介滤镜"]],()=>S.layer,v=>S.layer=v);
-  chips("d-medium","medium"); chips("d-tone","tone"); chipsHead(); /* subject: no filter panel by design (2026-12-28: completion closed; data kept on cards + searchable) */
+  chips("d-medium","medium"); chips("d-tone","tone"); chipsHead();
+  setPanel(!!(S.medium.size||S.tone.size||S.head.size) || window.matchMedia("(min-width:1024px)").matches);
+  document.getElementById("filtertoggle").onclick=()=>setPanel(document.getElementById("filterpanel").hidden); /* subject: no filter panel by design (2026-12-28: completion closed; data kept on cards + searchable) */
   const srcEl=document.getElementById("srcs");
   META.sources.forEach(s=>{
     const lab=document.createElement("label"); lab.className="src";
