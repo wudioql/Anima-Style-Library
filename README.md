@@ -14,7 +14,7 @@
 - 897 条历史候选池完整归档（893 原候选剩余 + 4 位低体量零图画师；四人裁决结论见 `docs/handoff.md`，原件在 git 历史），不进入核心浏览。原 919 候选中的 26 人已于 2026-12-27 按头部定义达标晋升核心库（归档状态原文即「暂缓—待头部画师信息整合」，非永久排除）。
 
 ## 演示
-打开项目根目录的 `anima_style_library.html`。
+打开项目根目录的 `anima_style_library.html`，或访问 GitHub Pages：`https://wudioql.github.io/Anima-Style-Library/`（由 `.github/workflows/pages.yml` 部署根目录单文件页；首次需在仓库 Settings → Pages 将 Source 设为 GitHub Actions）。
 
 ## 快速开始
 在仓库父目录执行：

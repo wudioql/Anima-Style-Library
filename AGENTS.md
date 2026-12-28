@@ -44,7 +44,7 @@ python3 scripts/check_url_liveness.py --url '<artists.json 中的问题 URL>'
 `validate_library.py` 做语义校验（tier/prompt_layer/维度词表/alias 交叉引用/ip 注册表/头部轻标注/images_pending 数据一致性）与派生同步检查；检查通过不证明画师身份、图像质量或 CDN 可用性（图片有 onerror 占位降级，CDN 存活以抽样为准）。`tests/test_library.py` 含变异用例与搜索基准；CI（`.github/workflows/ci.yml`）跑编译、rebuild、派生同步门（`git diff --exit-code`）、只读校验与单测。有意数据变更应先提交当前状态并通过 `--rebuild` 同步，不手改校验器或 manifest。
 
 ## 7. Git 工作流与提交规范
-本地 Git 仓库位于项目根目录，当前分支为 `main`，已配置 `origin`：`https://github.com/wudioql/Anima-Style-Library.git`。不要自动提交、推送或新增/修改远程，未来 GitHub 工作须另行决定。
+本地 Git 仓库位于项目根目录，当前分支为 `main`，已配置 `origin`：`https://github.com/wudioql/Anima-Style-Library.git`。不要自动提交、推送或新增/修改远程。GitHub Pages：`.github/workflows/pages.yml` 于 push `main` 部署根目录单文件页（artifact 仅含 `anima_style_library.html` → `index.html`）；首次启用在仓库 Settings → Pages 将 Source 设为 GitHub Actions，发布至 `https://wudioql.github.io/Anima-Style-Library/`。
 
 ## 8. 关键设计原则与约束
 - 修改主库前先提交当前状态（一批一提交即备份点；`backups/` 已 gitignore，不再入仓），并通过 `validate_library.py --rebuild` 同步派生文件。
