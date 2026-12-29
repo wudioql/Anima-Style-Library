@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "manifestUpdated": "2026-12-29",
+  "note": "Raw upstream snapshots and historical captures retained for provenance. Paths are relative to raw-archive/. These files are not a substitute for artists.json or proof of actual training counts.",
+  "files": [
+    {
+      "path": "data/animadex_artists.json",
+      "bytes": 8383197,
+      "sha256": "cd67977bf0bd755a12ee3f948c94b68ae7656d9ee726f2be773aef153a11bc13"
+    },
+    {
+      "path": "data/artists_before_mooshie_recovery.json",
+      "bytes": 526351,
+      "sha256": "8e868adfb6ebc2b67e98ca32cdb50d781224e3671362dcc6373c461b6e6882c5"
+    },
+    {
+      "path": "data/danbooru_tag_checks.json",
+      "bytes": 8908,
+      "sha256": "cc57c8de986275e4ce80b837cf08d5605c19c64520b977e35d1e3fbb53dd24d3"
+    },
+    {
+      "path": "data/joedeng_styles.json",
+      "bytes": 523811,
+      "sha256": "b9a18aeac1c29ec25c309d20e003d5075fe6dacae88898fa0165fe8eb76298c6"
+    },
+    {
+      "path": "data/mooshie_aliases_index.ts",
+      "bytes": 5364,
+      "sha256": "1bd11ac859338ac3ab797b7f50e1230143233e7902dc1a8874ba44b22082e764"
+    },
+    {
+      "path": "data/mooshie_all.json",
+      "bytes": 35882723,
+      "sha256": "e5fcdc80def755801e486b8fcf6d3c707f32949ddecd4c05b75b21414c8d1a8c"
+    },
+    {
+      "path": "data/mooshie_manifest.json",
+      "bytes": 3463,
+      "sha256": "c70303d9e89b38642467c93eefeb6dd2f5650bb46557a62900c1b50580e8f379"
+    },
+    {
+      "path": "data/mooshie_recovery_report.json",
+      "bytes": 4435,
+      "sha256": "48c16dc264a1bc836434a5349ec7ed1f45497cad9404f1596a03b5c380c33366"
+    },
+    {
+      "path": "data/mooshie_search.json",
+      "bytes": 6005155,
+      "sha256": "8e4bbc0c0eeea32f156a66759a1a7bf3cf91e8a8163baa1665378d656ef64c60"
+    },
+    {
+      "path": "data/mooshie_shard0.json",
+      "bytes": 47497,
+      "sha256": "4f6a128e98b9493653d14458f8bc76fb6d0ed8b274fd0ed855dfc8c6315d76ff"
+    },
+    {
+      "path": "data/thetacursed_data.js",
+      "bytes": 6093972,
+      "sha256": "c48f9e78a9d526c016b2585973b68733ae9916f47a00a767208fff01c1370c1b"
+    },
+    {
+      "path": "history/animadex-pages.tar.gz",
+      "bytes": 939239,
+      "sha256": "8efa68d62104a191a549c8fc459cceff583917e26eed324c5c050c002f713315",
+      "note": "Historical raw capture/backup retained for provenance; not current master data."
+    },
+    {
+      "path": "history/pre-project-backups.tar.gz",
+      "bytes": 1836467,
+      "sha256": "bc46d84a5c5afbe5f6bab2201fbca2d0bed6af929b9910d964fd0493ea0d5096",
+      "note": "Historical raw capture/backup retained for provenance; not current master data."
+    }
+  ]
+}

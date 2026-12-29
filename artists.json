@@ -6054,7 +6054,7 @@
       "tier": "T3",
       "prompt_layer": "artist",
       "aliases": [],
-      "style_fingerprint_zh": "上游「冷峻机甲美少女」分组条目（与同组另两名画师共用分组描述）：机械武装与无机质美少女结合的绝对标杆，整体色调偏冷灰，气质极度酷飒与清冷。独立 tag（体量 466），选用以样本图为准。",
+      "style_fingerprint_zh": "上游「冷峻机甲美少女」分组条目（与同组另两名画师共用分组描述）：机械武装与无机质美少女结合的绝对标杆，整体色调偏冷灰，气质极度酷飒与清冷。独立 tag（Theta 快照帖数 466，非实际训练帖数），选用以样本图为准。",
       "sample_images": [
         "https://assets.thetacursed.com/anima-base/3/79558.webp",
         "https://blobs.animadex.net/ArtistOutputs/neco.png?v=1779631669",
@@ -6082,7 +6082,7 @@
       "tier": "T3",
       "prompt_layer": "artist",
       "aliases": [],
-      "style_fingerprint_zh": "上游「冷峻机甲美少女」分组条目（与同组另两名画师共用分组描述）：机械武装与无机质美少女结合的绝对标杆，整体色调偏冷灰，气质极度酷飒与清冷。独立 tag（体量 71，训练量低，还原弱于同组），选用以样本图为准。",
+      "style_fingerprint_zh": "上游「冷峻机甲美少女」分组条目（与同组另两名画师共用分组描述）：机械武装与无机质美少女结合的绝对标杆，整体色调偏冷灰，气质极度酷飒与清冷。独立 tag（Theta 快照帖数 71，非实际训练帖数；还原弱于同组），选用以样本图为准。",
       "sample_images": [
         "https://assets.thetacursed.com/anima-base/29/612911.webp",
         "https://cdn.mooshieblob.com/20260425_anima_all_artists/images/necojishi-5a4587f844-p2.avif",
@@ -6793,7 +6793,7 @@
       "tier": "T1",
       "prompt_layer": "artist",
       "aliases": [],
-      "style_fingerprint_zh": "上游「狂气张力」分组条目（与同组另两名画师共用分组描述）：极具张力的奇幻狂气氛围，线条凌乱而富有动感，恶魔与异形元素直接拉满。独立 tag（体量 2084），选用以样本图为准。",
+      "style_fingerprint_zh": "上游「狂气张力」分组条目（与同组另两名画师共用分组描述）：极具张力的奇幻狂气氛围，线条凌乱而富有动感，恶魔与异形元素直接拉满。独立 tag（Theta 快照帖数 2084，非实际训练帖数），选用以样本图为准。",
       "sample_images": [
         "https://assets.thetacursed.com/anima-base/1/65246.webp",
         "https://blobs.animadex.net/ArtistOutputs/dagasi.png?v=1779617434",
@@ -6818,7 +6818,7 @@
       "tier": "T1",
       "prompt_layer": "artist",
       "aliases": [],
-      "style_fingerprint_zh": "上游「狂气张力」分组条目（与同组另两名画师共用分组描述）：极具张力的奇幻狂气氛围，线条凌乱而富有动感，恶魔与异形元素直接拉满。独立 tag（体量 2604），选用以样本图为准。",
+      "style_fingerprint_zh": "上游「狂气张力」分组条目（与同组另两名画师共用分组描述）：极具张力的奇幻狂气氛围，线条凌乱而富有动感，恶魔与异形元素直接拉满。独立 tag（Theta 快照帖数 2604，非实际训练帖数），选用以样本图为准。",
       "sample_images": [
         "https://assets.thetacursed.com/anima-base/1/10043.webp",
         "https://blobs.animadex.net/ArtistOutputs/yohane.png?v=1779616027",
@@ -18598,7 +18598,9 @@
       "type": "artist",
       "tier": "T1",
       "prompt_layer": "artist",
-      "aliases": [],
+      "aliases": [
+        "@youmu-kun"
+      ],
       "style_fingerprint_zh": "",
       "sample_images": [
         "https://assets.thetacursed.com/anima-base/1/250828.webp",
@@ -18614,6 +18616,7 @@
         ],
         "subject": []
       },
+      "usage_notes": "经验提示（未验证）：曾用名 @youmu-kun 画风基本一致；@youyume-kun 可能引入非要求文字，@youmu-kun 大概率可避免，可优先尝试。",
       "volume_raw": 1631,
       "uniqueness_raw": 26.25
     },

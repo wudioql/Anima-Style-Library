@@ -1,14 +1,14 @@
 {
-  "note": "tier人工uplift（只升不降）：tag -> {tier, reason}。校验器复算公式（T0: volume>=2500且uniqueness>3.77; T1: >=1500; T2: >=800; 其余T3，无volume_raw同T3）后与本表取较优者比对存储值；override不再优于公式时校验器报错须清理。规范见docs/fingerprint_guide.md。",
+  "note": "tier 人工 uplift（只升不降）：tag -> {tier, reason}。公式使用 Theta 快照 volume_raw/post_count（非实际训练帖数）与 uniqueness_raw；校验器复算公式后要求 override 只升不降。规范见 docs/fingerprint_guide.md。",
   "generatedOn": "2026-12-27",
   "overrides": {
     "@yoneyama mai": {
       "tier": "T0",
-      "reason": "旧T0保T0：EVA官方漫画家，独特性7.58，theta体量299为索引偏差"
+      "reason": "旧T0保T0：EVA官方漫画家，独特性7.58，Theta 快照帖数 299 为索引偏差"
     },
     "@wlop": {
       "tier": "T0",
-      "reason": "旧T0保T0：全球级插画师，theta体量367低估"
+      "reason": "旧T0保T0：全球级插画师，Theta 快照帖数 367 低估"
     },
     "@kim hyung tae": {
       "tier": "T0",
@@ -36,7 +36,7 @@
     },
     "@rariatto \\(ganguri\\)": {
       "tier": "T0",
-      "reason": "旧T0保T0：库内像素风格唯一标杆（公式T1，体量2473差一步）"
+      "reason": "旧T0保T0：库内像素风格唯一标杆（公式 T1，Theta 快照帖数 2473 差一步）"
     },
     "@slugbox": {
       "tier": "T0",
@@ -44,11 +44,11 @@
     },
     "@rj \\(lingshih10\\)": {
       "tier": "T1",
-      "reason": "旧T0保底T1：genshin同人画师，Danbooru仅122帖训练信号弱，不保T0"
+      "reason": "旧 T0 保底 T1：genshin 同人画师，现有来源证据不足以保 T0"
     },
     "@qys3": {
       "tier": "T1",
-      "reason": "旧T0保底T1：公式T3（体量585/独特性3.24），依据不足以保T0"
+      "reason": "旧T0保底T1：公式 T3（Theta 快照帖数 585 / 独特性 3.24），依据不足以保T0"
     },
     "@hetza \\(hellshock\\)": {
       "tier": "T1",

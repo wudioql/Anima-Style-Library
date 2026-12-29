@@ -1,50 +1,86 @@
 # Anima Style Library
 
-> 静态 JSON / HTML 视觉参考库；代码 MIT（见 `LICENSE`），数据与图片权利见 `DATA-NOTICE.md`。
+> 静态 JSON / 单文件 HTML 视觉参考库；代码 MIT（见 `LICENSE`），数据与图片权利见 `DATA-NOTICE.md`。
 
 ## 简介
-维护精确标签、风格梯队和来源证据，并提供可筛选的浏览页。仓库原始目标是**静态 JSON + 单文件 HTML，供人浏览、比较并手动选择标签**。主库 schema v0.4（726 单元：624 画师 + 102 风格；画师含 238 策展条目 + 378 头部批量图片条目 + 8 名 theta-gate 补入）。
 
-## 功能特性
-- 单文件 HTML 浏览，默认全量显示，按提示层（画师骨架 / 氛围软注入 / IP硬覆写 / 媒介滤镜）分组；支持提示层与画法/氛围筛选（题材轴已摘除筛选面板，数据保留并显示于卡片且可搜索（补全队列已关停）），筛选状态同步到 URL（可分享/深链），按 `/` 快速聚焦搜索；支持浅/深双主题（默认跟随系统，可手动切换并记住偏好），窄屏下筛选面板默认收起、可手动展开；画师卡面 T0/T1 角标为用途等级（体量公式 + 人工校正，见 `docs/fingerprint_guide.md`）。
-- 模糊搜索：归一化（下划线/空格、`@`、括号与转义等价）后分词匹配，字段含 tag/中文名/维度词/IP/头部标记与风格指纹，多词顺序不限、≥3 字可缺字（如 `yoneyama_mai`、`@zun (artist)`、维度名、「明日舟」均可命中）。
-- 四个图片来源可分别勾选：thetacursed → animadex → Mooshie 2 → Mooshie 1，默认仅 thetacursed（mooshie 探针带指令性内容，降权但可选）；无该来源样本时显示提示不自动回退；图片加载失败自动占位。2026-12-28 起新增头部轻标注筛选（顶流/百搭/IP主美，`data/head_marks.json`，每条留 reason），与 tier 正交；T6 单元以 `usage_notes` 呈现源文件原「强制覆写效果」句。三类风格层（氛围软注入/IP硬覆写/媒介滤镜）均为纯文本词条、无样本图，页面不显示图片区。
-- 语义校验：`validate_library.py` 检查词表、交叉引用、提示层一致性与派生同步；`tests/` 含变异用例与搜索基准，CI 自动运行。
-- 精确标签、指纹与来源证据；一键复制 tag（默认保留 `\(` `\)` 转义以适配本地生图语法，可在筛选栏关闭开关脱转义），复制失败时可手动选取降级。
-- 897 条历史候选池完整归档（893 原候选剩余 + 4 位低体量零图画师；四人裁决结论见 `docs/handoff.md`），不进入核心浏览。原 919 候选中的 26 人已于 2026-12-27 按头部定义达标晋升核心库（归档状态原文即「暂缓—待头部画师信息整合」，非永久排除）。
+维护精确标签、风格梯队和来源证据，并提供可筛选的浏览页。项目目标是**静态 JSON + 单文件 HTML，供人浏览、比较并手动选择标签**。主库 schema v0.4，当前为 **726 个核心单元（624 画师 + 102 风格）**，另保留 **897 条 deferred 归档**。
 
-## 演示
-打开项目根目录的 `anima_style_library.html`，或访问 GitHub Pages：`https://wudioql.github.io/Anima-Style-Library/`（由 `.github/workflows/pages.yml` 部署根目录单文件页；首次需在仓库 Settings → Pages 将 Source 设为 GitHub Actions）。
+## 浏览页
+
+打开根目录的 `anima_style_library.html`，或访问 GitHub Pages：<https://wudioql.github.io/Anima-Style-Library/>。生成页由 `.github/workflows/pages.yml` 部署；不要直接编辑生成的 HTML，改 `scripts/template.html` 后重建。
+
+- 默认显示全部单元，按提示层分组；四层总览为单选，再次点击当前层可取消，未选层表示全部。
+- 支持层内名称、**Theta 快照帖数（`post_count`）**、上游 Unique 和固定种子随机排序；缺失值始终在后，随机顺序由 `tag + seed` 复现。
+- 内容筛选包括层、画法、氛围、头部轻标注和搜索；题材数据保留并可搜索，但不恢复 subject 筛选或补全队列。
+- 搜索支持归一化分词模糊匹配（小写、`_`/`@`/括号/转义等价，多词顺序不限，≥3 字可缺字子序列）。
+- 筛选、排序、种子、搜索和样本来源同步 URL，并兼容旧层链接；`sources=` 表示不选择任何图片来源。
+- “样本显示”和“复制设置”独立于内容筛选面板。清除筛选不刷新页面，重置层/画法/氛围/头部/搜索，保留排序、样本显示（含来源）和复制设置。
+- 复制 tag 默认保留 `\(`/`\)` 转义；只有在独立“复制设置”区域关闭开关时才脱转义。
+- 支持浅/深双主题、可收起筛选面板和窄屏布局。三个风格层（氛围软注入 / IP 硬覆写 / 媒介滤镜）均为纯文本词条。
+
+> **计数口径：** `volume_raw` 来自 Theta 快照的 `post_count`，界面称“Theta 快照帖数”，不是已验证的实际训练帖数。不同来源的计数不能混算。
+
+## 数据与样本图
+
+- `artists.json` 是权威主库；`data/deferred_candidates_archive.json` 是 897 条历史候选池，不进入核心浏览。
+- 三个网站共四个图片通道：ThetaCursed、Animadex、Mooshie p2、Mooshie p1；Mooshie 1/2 是同站变体，默认仅 ThetaCursed。
+- 样图是固定提示词/场景的生成探针，不是原始画师作品。生成文字乱码/缺失及跨标签角色或构图相似不作身份判定、合并或改名依据。
+- `@youyume-kun` 的本地 alias 和 usage note 是已批准的特殊裁决，不代表已验证的模型行为或风格指纹；来源分离的计数边界见 [来源与帖数措辞](docs/fingerprint_guide.md#5-来源与帖数措辞)。
+
+## 三源与判据
+
+“三源”指 **ThetaCursed、Mooshie、Animadex**；BetaDoggo 只是交叉核对用的相关数据集，Danbooru/Gelbooru 的实时值只作诊断。
+
+| 来源 | 网站 | 本库用途 |
+|---|---|---|
+| ThetaCursed | [animastyles.thetacursed.com](https://animastyles.thetacursed.com/) | `volume_raw` / `uniqueness_raw` 及默认样本源；仓库内快照 42,509 行 |
+| Mooshie | [anima.mooshieblob.com](https://anima.mooshieblob.com/) | `postCount` 与 p1/p2 样图；仓库内快照 42,197 行 |
+| Animadex | [animadex.net](https://animadex.net/) | 第二样本源及 `count` 对比；仓库内快照 15,879 行 |
+
+官方 [Anima 模型卡](https://huggingface.co/circlestone-labs/Anima) 只明确 anime 数据知识截止到 **2025 年 9 月（月份）**，没有公开 per-tag 实际训练帖数。完整来源、快照、字段和日期边界见 [来源与帖数规范](docs/fingerprint_guide.md#5-来源与帖数措辞)。
+
+## 目录结构
+
+| 目录 / 文件 | 内容 |
+|---|---|
+| `artists.json`、`anima_style_library.html`、`manifest.json` | 权威主库、生成页和派生校验清单 |
+| `data/` | 三份现役数据：deferred 归档、tier overrides、head marks |
+| `scripts/` | 模板、构建、语义校验和单 URL 检查 |
+| `tests/` | Python 回归、可选 Playwright 回归及最近一次 UI 验证 JSON |
+| `docs/` | 仅保留当前交接、数据/指纹/tier 规范和生成的维度覆盖率 |
+| `sources/anima01_artists-styles.md` | 唯一保留的上游源表 |
+| `raw-archive/` | 上游快照与历史捕获；`MANIFEST.json` 记录 13 个文件的哈希 |
 
 ## 快速开始
-在仓库父目录执行：
+
+在仓库根目录执行（无需 npm install）：
 
 ```bash
-cd Anima-Style-Library
 python3 scripts/validate_library.py
 python3 -m unittest discover -s tests -v
 ```
 
-重建命令及安全边界见 `AGENTS.md` 第 4 节。
+只有已批准的主库或派生逻辑变更时才重建：
 
-## 使用文档
+```bash
+python3 scripts/validate_library.py --rebuild
+```
+
+默认测试不要求 Playwright。可选浏览器回归会写入 `tests/ui-verification-20261229.json`；命令、报告路径和证据边界见 [当前交接](docs/handoff.md#5-验证与复现)。
+
+## 文档
+
 - [AI 规则与命令](AGENTS.md)
 - [当前状态与交接](docs/handoff.md)
-- 897 条候选池归档：`data/deferred_candidates_archive.json`（纯数据清单，原 MD 渲染副本已去重删除）
+- [数据、指纹、tier、来源与准入规范](docs/fingerprint_guide.md)
 - [维度覆盖率（生成文件）](docs/dimension_coverage.md)
-- [指纹写法与等级规范](docs/fingerprint_guide.md)
+- [最近一次 UI 验证结果](tests/ui-verification-20261229.json)
 
-## 配置
-不需要环境变量；现役脚本使用项目相对路径。
+## 开发与贡献
 
-## 开发 / 贡献指南
-修改主库前先提交当前状态（一批一提交即备份点），并遵循 `AGENTS.md` 的同步与校验规则。当前范围、已撤回流程和历史材料的边界见 `docs/handoff.md`。
+修改主库前先提交当前状态，并遵循 `AGENTS.md` 的同步与校验规则。不要自动合并标签、提升 deferred、执行全量 URL 扫描或恢复已停用的指纹/API 流程。本地提交仅在维护者明确要求时进行，不自动推送。
 
-## 许可证
-代码与原创文档为 MIT（`LICENSE`）；主库中的第三方标签与样本图片（Mooshie/thetacursed/animadex）权利归原站及原作者，详见 `DATA-NOTICE.md`。
+## 许可证与致谢
 
-## 致谢 / 相关项目
-thetacursed、Animadex、Mooshie、Joedeng；姊妹仓 [Style-Encyclopedia](https://github.com/wudioql/Style-Encyclopedia)（通用画风短语库，与本库的精确标签定位互补）。
-
-## 其他
-2026-12-28 仓库整理后只保留现役文件：主库与派生文件、脚本、测试、三份现役 `data/`、三份现役 `docs/` 与唯一原始源文件 `sources/anima01 画师+风格库-改.md`。过程/追溯目录（`history/`、`backups/`、`evidence/`、`audit-out/`）已移出版本库（历史已于 2026-12-28 重写覆盖），结论见 `docs/handoff.md`；原始上游倾泻（约 58MB）随仓保留于 `raw-archive/`（clone 后即可按 dumps 复跑门槛，免重新拉取），清单见 `data/RAW_ARCHIVE_MANIFEST.json`。
+代码与原创文档为 MIT（`LICENSE`）；主库中的第三方标签、快照和样本图片权利归原站及原作者，详见 `DATA-NOTICE.md`。相关项目：thetacursed、Animadex、Mooshie、Joedeng，以及姊妹仓 [Style-Encyclopedia](https://github.com/wudioql/Style-Encyclopedia)。

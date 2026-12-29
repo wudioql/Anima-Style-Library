@@ -6,6 +6,7 @@ normalization bench (mirrors template.html norm()), size budget.
 Run: python3 -m unittest discover -s tests -v
 """
 import copy
+import gzip
 import importlib.util
 import json
 import re
@@ -226,11 +227,48 @@ class TestSearchBench(unittest.TestCase):
         self.assertIn("vaporwave", search("vaporwave"))
 
 
+class TestUIContract(unittest.TestCase):
+    def test_sort_overview_and_source_state_are_built(self):
+        html = (ROOT / "anima_style_library.html").read_text(encoding="utf-8")
+        for element_id in ("sortby", "sortdir", "shuffle", "overview", "overviewgrid", "overviewnote"):
+            self.assertIn(f'id="{element_id}"', html, element_id)
+        self.assertNotIn('id="overviewall"', html)
+        self.assertNotIn('id="overviewclear"', html)
+        self.assertNotIn('id="layers"', html)
+        self.assertIn('params.has("sources")', html)
+        self.assertIn('if(S.sort!=="name")p.set("sort",S.sort)', html)
+        self.assertIn('if(S.layer && u.prompt_layer!==S.layer)', html)
+        self.assertIn('S.layer=S.layer===value?"":value', html)
+        self.assertIn('<span class="sr-only">风格指纹： </span>', html)
+        self.assertNotIn('<span class="lab2">风格指纹 · </span>', html)
+        self.assertNotIn('已选 1/4', html)
+        self.assertIn('controls-row', html)
+        self.assertIn('固定提示词/场景', html)
+        self.assertIn('id="displaypanel"', html)
+        self.assertIn('id="copyesc"', html)
+        self.assertIn('<option value="volume">Theta 快照帖数</option>', html)
+        self.assertIn('Theta 快照帖数 post_count，非实际训练帖数', html)
+        self.assertNotIn('训练量低', html)
+        self.assertNotIn('<option value="volume">训练帖数</option>', html)
+        self.assertIn('非实际训练帖数', html)
+        self.assertIn('function resetFilters()', html)
+        self.assertIn('document.getElementById("clear").onclick=resetFilters', html)
+        self.assertNotIn('location.search=""', html)
+        self.assertIn('randomRank', html)
+
+
 class TestBudgets(unittest.TestCase):
     def test_html_size_budget(self):
         size = (ROOT / "anima_style_library.html").stat().st_size
-        # 540KB: 520KB base + T6 effect notes (54 units) + head_marks meta (2026-12-28)
-        self.assertLess(size, 560_000, f"HTML payload grew to {size} bytes (budget 560KB)")
+        # 2026-12-29: independent sort + layer overview add 8,532 raw bytes;
+        # the P0 browser/gzip budget review sets a 570KB raw ceiling.
+        self.assertLess(size, 570_000, f"HTML payload grew to {size} bytes (budget 570KB)")
+
+    def test_html_gzip_size_budget(self):
+        raw = (ROOT / "anima_style_library.html").read_bytes()
+        size = len(gzip.compress(raw, compresslevel=9, mtime=0))
+        # The same P0 UI batch adds only ~2.2KB after gzip compression.
+        self.assertLess(size, 100_000, f"gzip HTML payload grew to {size} bytes (budget 100KB)")
 
     def test_prompt_pack_head_first(self):
         for u in LIBRARY["core_units"]:

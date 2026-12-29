@@ -1,0 +1,298 @@
+{
+  "url": "anima_style_library.html",
+  "checks": {
+    "default_726_cards": {
+      "passed": true,
+      "details": null
+    },
+    "overview_four_layers": {
+      "passed": true,
+      "details": null
+    },
+    "overview_open_by_default": {
+      "passed": true,
+      "details": null
+    },
+    "default_result_count": {
+      "passed": true,
+      "details": null
+    },
+    "overview_no_duplicate_tabs": {
+      "passed": true,
+      "details": null
+    },
+    "overview_no_show_all_button": {
+      "passed": true,
+      "details": null
+    },
+    "overview_no_clear_button": {
+      "passed": true,
+      "details": null
+    },
+    "fingerprint_visible_prefix_removed": {
+      "passed": true,
+      "details": null
+    },
+    "sort_filter_same_row": {
+      "passed": true,
+      "details": null
+    },
+    "display_settings_outside_filter_panel": {
+      "passed": true,
+      "details": null
+    },
+    "overview_filters_T6": {
+      "passed": true,
+      "details": null
+    },
+    "overview_url_layer": {
+      "passed": true,
+      "details": null
+    },
+    "overview_pressed_state": {
+      "passed": true,
+      "details": null
+    },
+    "overview_selected_layer_note": {
+      "passed": true,
+      "details": null
+    },
+    "overview_single_switch_T7": {
+      "passed": true,
+      "details": null
+    },
+    "overview_single_pressed_states": {
+      "passed": true,
+      "details": null
+    },
+    "overview_toggle_off_restores_726": {
+      "passed": true,
+      "details": null
+    },
+    "overview_none_means_all_pressed_states": {
+      "passed": true,
+      "details": null
+    },
+    "overview_can_collapse": {
+      "passed": true,
+      "details": null
+    },
+    "search_reopens_overview": {
+      "passed": true,
+      "details": null
+    },
+    "legacy_single_layer_deep_link": {
+      "passed": true,
+      "details": null
+    },
+    "plural_layer_alias_deep_link": {
+      "passed": true,
+      "details": null
+    },
+    "legacy_comma_link_uses_first_layer": {
+      "passed": true,
+      "details": null
+    },
+    "name_desc_url": {
+      "passed": true,
+      "details": null
+    },
+    "name_desc_changes_order": {
+      "passed": true,
+      "details": {
+        "before": "@0 \\(znanimo\\)",
+        "after": "@zyugoya"
+      }
+    },
+    "volume_desc_first": {
+      "passed": true,
+      "details": {
+        "actual": "@dairi",
+        "expected": "@dairi"
+      }
+    },
+    "volume_missing_last": {
+      "passed": true,
+      "details": "@zun \\(artist\\)"
+    },
+    "volume_url": {
+      "passed": true,
+      "details": null
+    },
+    "volume_asc_first": {
+      "passed": true,
+      "details": {
+        "actual": "@kuroblood",
+        "expected": "@kuroblood"
+      }
+    },
+    "volume_asc_missing_last": {
+      "passed": true,
+      "details": "@zun \\(artist\\)"
+    },
+    "volume_asc_url": {
+      "passed": true,
+      "details": null
+    },
+    "unique_desc_first": {
+      "passed": true,
+      "details": {
+        "actual": "@xinzoruo",
+        "expected": "@xinzoruo"
+      }
+    },
+    "unique_missing_last": {
+      "passed": true,
+      "details": "@zun \\(artist\\)"
+    },
+    "random_seed_url": {
+      "passed": true,
+      "details": null
+    },
+    "shuffle_changes_seed": {
+      "passed": true,
+      "details": null
+    },
+    "shuffle_changes_order": {
+      "passed": true,
+      "details": null
+    },
+    "random_reload_reproducible": {
+      "passed": true,
+      "details": null
+    },
+    "random_filter_preserves_relative_order": {
+      "passed": true,
+      "details": null
+    },
+    "default_source_theta": {
+      "passed": true,
+      "details": null
+    },
+    "sources_url_roundtrip": {
+      "passed": true,
+      "details": "anima_style_library.html?sources=thetacursed%2Canimadex"
+    },
+    "sources_reload_checked": {
+      "passed": true,
+      "details": null
+    },
+    "single_source_url": {
+      "passed": true,
+      "details": null
+    },
+    "empty_sources_url": {
+      "passed": true,
+      "details": "anima_style_library.html?sources="
+    },
+    "empty_sources_reload": {
+      "passed": true,
+      "details": null
+    },
+    "deep_link_combines_state": {
+      "passed": true,
+      "details": null
+    },
+    "clear_test_reaches_empty_state": {
+      "passed": true,
+      "details": null
+    },
+    "clear_test_sets_all_content_filters": {
+      "passed": true,
+      "details": null
+    },
+    "clear_filters_no_reload": {
+      "passed": true,
+      "details": null
+    },
+    "clear_filters_resets_content": {
+      "passed": true,
+      "details": null
+    },
+    "clear_filters_preserves_display_and_sort": {
+      "passed": true,
+      "details": null
+    },
+    "clear_button_no_reload": {
+      "passed": true,
+      "details": null
+    },
+    "clear_button_preserves_display_and_sort": {
+      "passed": true,
+      "details": null
+    },
+    "mobile_no_horizontal_overflow": {
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "bodyWidth": 390,
+        "columns": 2,
+        "firstCardY": 755.078125,
+        "filterHidden": true,
+        "page_errors": []
+      }
+    },
+    "mobile_overview_two_columns": {
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "bodyWidth": 390,
+        "columns": 2,
+        "firstCardY": 755.078125,
+        "filterHidden": true,
+        "page_errors": []
+      }
+    },
+    "mobile_first_card_near_viewport": {
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "bodyWidth": 390,
+        "columns": 2,
+        "firstCardY": 755.078125,
+        "filterHidden": true,
+        "page_errors": []
+      }
+    },
+    "mobile_filter_collapsed": {
+      "passed": true,
+      "details": null
+    },
+    "mobile_overview_filter": {
+      "passed": true,
+      "details": null
+    },
+    "mobile_source_deep_link_display_visible": {
+      "passed": true,
+      "details": null
+    },
+    "file_url_deep_link": {
+      "passed": true,
+      "details": "anima_style_library.html?layer=artist&sort=unique&sources=animadex"
+    },
+    "no_javascript_page_errors": {
+      "passed": true,
+      "details": []
+    }
+  },
+  "page_errors": [],
+  "desktop": {
+    "dom_nodes": 12434,
+    "body_scroll_height": 106220
+  },
+  "mobile": {
+    "viewport": 390,
+    "bodyWidth": 390,
+    "columns": 2,
+    "firstCardY": 755.078125,
+    "filterHidden": true,
+    "page_errors": []
+  },
+  "file_url": "anima_style_library.html?layer=artist&sort=unique&sources=animadex",
+  "file_url_page_errors": [],
+  "html_bytes": 566489,
+  "html_gzip9_bytes": 98287,
+  "html_sha256": "675ced5bef734b9fefd4f6c282329b7558eaa9e64482330ac8587373d9268eb5",
+  "artifact": "anima_style_library.html",
+  "checks_passed": 60
+}

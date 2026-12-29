@@ -47,18 +47,16 @@
   .bar .inner{max-width:1640px;margin:0 auto}
   .row{display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin-bottom:5px}
   .row:last-child{margin-bottom:2px}
+  .controls-row{flex-wrap:nowrap}
+  .controls-row #sortnote{min-width:0}
+  .controls-row #filtertoggle{flex:none}
   .lab{font-family:var(--serif);font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--ink2);min-width:50px}
-  #lab-layer{font-size:15px;font-weight:900;letter-spacing:.06em;color:var(--ink);min-width:58px}
   .searchwrap{position:relative;flex:1;min-width:240px}
   .searchwrap:focus-within{border-color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 28%,transparent)}
   #q{width:100%;padding:7px 40px 7px 12px;border:1px solid var(--line);border-radius:10px;font-size:14.5px;font-family:inherit;background:var(--bg);color:var(--ink)}
   #q:focus{outline:none}
   .searchwrap kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;background:var(--seg);pointer-events:none}
   #n{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
-  .seg{display:inline-flex;gap:2px;background:var(--seg);border:1px solid var(--line);border-radius:10px;padding:3px;flex-wrap:wrap}
-  .tab{font-size:13px;min-height:30px;padding:4px 12px;border-radius:8px;border:0;background:transparent;color:var(--ink2);cursor:pointer;font-weight:600;transition:background-color .15s,color .15s}
-  .tab:hover{color:var(--ink)}
-  .tab.on{background:var(--on-bg);color:var(--on-fg);box-shadow:0 0 0 2px var(--seg)}
   .chip{font-size:12px;min-height:28px;padding:3px 10px;border-radius:17px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink2);cursor:pointer;font-weight:500;display:inline-flex;align-items:center;transition:background-color .15s,color .15s,border-color .15s}
   .chip:hover{border-color:var(--ink2);color:var(--ink)}
   .chip.on{background:var(--on-bg);color:var(--on-fg);border-color:var(--on-bg);box-shadow:0 0 0 2px var(--surface)}
@@ -77,6 +75,28 @@
   .filtertoggle:hover{border-color:var(--ink);color:var(--ink)}
   .filtertoggle .cnt{background:var(--accent);color:var(--accent-fg);border-radius:9px;padding:0 7px;font-size:11px;font-weight:700;font-variant-numeric:tabular-nums}
   #filterpanel[hidden]{display:none}
+  /* Display and copy preferences are independent from content filters. */
+  #displaypanel{background:var(--surface);border-bottom:1px solid var(--line);padding:7px 28px 5px}
+  #displaypanel .display-inner{max-width:1640px;margin:0 auto}
+  #displaypanel .row{margin-bottom:4px}
+  #displaypanel .row:last-child{margin-bottom:2px}
+  #srcs{display:inline-flex;flex-wrap:wrap;gap:5px;min-width:0}
+  #displaypanel .note,.filter-actions .note{flex:1 1 260px}
+  /* independent sort + layer overview */
+  .sortselect{min-height:30px;padding:3px 28px 3px 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:13px var(--sans)}
+  .sortdir,.shufflebtn{min-height:30px;padding:4px 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink2);cursor:pointer;font-size:13px;font-weight:600}
+  .sortdir:hover,.shufflebtn:hover{border-color:var(--ink);color:var(--ink)}
+  .sortdir[hidden],.shufflebtn[hidden]{display:none}
+  .overview{margin:16px 28px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+  .overview summary{cursor:pointer;padding:10px 14px;font-family:var(--serif);font-weight:700;font-size:16px;list-style-position:inside}
+  .overview summary .note{font-family:var(--sans);font-weight:400;margin-left:8px}
+  .overviewgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;padding:0 12px 12px}
+  .layercard{min-width:0;min-height:76px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink2);text-align:left;cursor:pointer}
+  .layercard:hover,.layercard.on{border-color:var(--accent);color:var(--ink)}
+  .layercard.on{box-shadow:0 0 0 2px var(--accent-tint)}
+  .layercard .layercard-name{display:block;font-weight:700;font-size:13px}
+  .layercard b{display:block;font-family:var(--serif);font-size:22px;line-height:1.2;color:var(--ink);font-variant-numeric:tabular-nums}
+  .layercard small{display:block;margin-top:3px;font-size:11px;color:var(--muted);line-height:1.4}
   /* sections + grid */
   main{max-width:1640px;margin:0 auto}
   .sec{padding:18px 28px 0;font-family:var(--serif);font-weight:700;font-size:20px;letter-spacing:.06em;scroll-margin-top:var(--baroff,150px);text-wrap:balance}
@@ -148,11 +168,19 @@
     header .stats b{font-size:16px}
     header .stats span{padding:0 10px}
     .bar{padding:8px 16px 6px}
+    #displaypanel{padding:7px 16px 5px}
+    #displaypanel .note,.filter-actions .note{flex:1 1 100%}
+    .sortselect{max-width:150px}
+    .controls-row{flex-wrap:wrap}
+    .controls-row #sortnote{flex:1 1 100%;order:5}
+    .controls-row #filtertoggle{order:4}
+    .overview{margin:12px 18px 0}
+    .overview summary{padding:9px 11px;font-size:15px}
+    .overview summary .note{display:block;margin:2px 0 0 20px;font-size:11px}
+    .overviewgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0 9px 9px}
+    .layercard{min-height:70px;padding:8px 9px}
+    .layercard b{font-size:20px}
     .lab{min-width:44px;flex:none}
-    #lab-layer{min-width:52px}
-    .seg{flex:1;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-    .seg::-webkit-scrollbar{display:none}
-    .tab{flex:none;white-space:nowrap}
     .sec{padding:20px 18px 0}
     .grid{padding:12px 18px 4px;grid-template-columns:1fr}
     html{scroll-padding-top:var(--baroff,168px)}
@@ -165,7 +193,7 @@
 <header>
   <div class="wrap">
     <div class="hrow"><h1>Anima Style Library</h1><button type="button" class="themetoggle" id="themetoggle" aria-label="切换深浅色（当前：跟随系统，点击切换）"><span id="themeicon" aria-hidden="true"></span><span id="themelabel">跟随系统</span></button></div>
-    <div class="sub">看图挑标签，一键复制。按画法、氛围与头部标记筛选，或按 <kbd>/</kbd> 快速搜索；筛选状态同步到网址，方便分享。</div>
+    <div class="sub">看图挑标签，一键复制。按画法、氛围与头部标记筛选，或按 <kbd>/</kbd> 快速搜索；筛选、排序与来源状态同步到网址，方便分享。</div>
     <div class="stats" id="stats"></div>
   </div>
 </header>
@@ -179,18 +207,30 @@
     </div>
     <span id="n" aria-live="polite"></span>
   </div>
-  <div class="row"><span class="lab" id="lab-layer">提示层</span><span id="layers" class="seg" role="group" aria-labelledby="lab-layer"></span><button type="button" class="filtertoggle" id="filtertoggle" aria-expanded="true" aria-controls="filterpanel">筛选<span class="cnt" id="filtercount" hidden>0</span></button></div>
-  <div id="filterpanel"><div class="row"><span class="note">堆叠：氛围软注入与 IP 硬覆写互斥；媒介滤镜同次最多 2 个；拼词：质量词 → T6/T5 → @画师 → T7 → 内容；笔触用「@画师 + IP 名」，强覆写才用 T6</div>
-  <div class="row"><span class="lab" id="lab-medium">画法</span><span id="d-medium" role="group" aria-labelledby="lab-medium"></span></div>
-  <div class="row"><span class="lab" id="lab-tone">氛围</span><span id="d-tone" role="group" aria-labelledby="lab-tone"></span></div>
-  <div class="row"><span class="lab" id="lab-head">头部</span><span id="d-head" role="group" aria-labelledby="lab-head"></span><span class="note">顶流=先单抽试它 · 百搭=底色不喧宾 · IP主美=官方味单抽</span></div>
-  <div class="row"><span class="lab" id="lab-src">样本来源</span><span id="srcs" role="group" aria-labelledby="lab-src"></span> <label class="src"><input type="checkbox" id="copyesc" checked> 复制保留 \(\) 转义</label>
-    <span class="note">默认仅 thetacursed（animadex 第二位，p1/p2 可选）；无样本时提示不回退；不勾来源则不显示图</span>
-    <button type="button" class="clearbtn" id="clear">清除过滤</button></div></div>
+  <div class="row controls-row"><span class="lab" id="lab-sort">排序</span><label class="sr-only" for="sortby">排序方式</label><select class="sortselect" id="sortby" aria-labelledby="lab-sort"><option value="name">名称</option><option value="volume">Theta 快照帖数</option><option value="unique">上游 Unique</option><option value="random">随机</option></select><button type="button" class="sortdir" id="sortdir">升序</button><button type="button" class="shufflebtn" id="shuffle" hidden>换一批</button><span class="note" id="sortnote">仅在当前可见层内排序</span><button type="button" class="filtertoggle" id="filtertoggle" aria-expanded="true" aria-controls="filterpanel">筛选<span class="cnt" id="filtercount" hidden>0</span></button></div>
+  <div id="filterpanel">
+    <div class="row"><span class="note">堆叠：氛围软注入与 IP 硬覆写互斥；媒介滤镜同次最多 2 个；拼词：质量词 → T6/T5 → @画师 → T7 → 内容；笔触用「@画师 + IP 名」，强覆写才用 T6</div>
+    <div class="row"><span class="lab" id="lab-medium">画法</span><span id="d-medium" role="group" aria-labelledby="lab-medium"></span></div>
+    <div class="row"><span class="lab" id="lab-tone">氛围</span><span id="d-tone" role="group" aria-labelledby="lab-tone"></span></div>
+    <div class="row"><span class="lab" id="lab-head">头部</span><span id="d-head" role="group" aria-labelledby="lab-head"></span><span class="note">顶流=先单抽试它 · 百搭=底色不喧宾 · IP主美=官方味单抽</span></div>
+    <div class="row filter-actions"><span class="note">清除筛选会保留排序、样本显示与复制设置</span><button type="button" class="clearbtn" id="clear" title="清除层、画法、氛围、头部和搜索；保留排序、样本显示与复制设置">清除筛选</button></div>
+  </div>
   </div>
 </div>
-<main id="out" tabindex="-1" aria-label="条目列表"></main>
-<div class="foot">数据：artists.json (schema v0.4) · 本页由 scripts/build_html.py 从主库生成 · 样本图为外部来源（thetacursed / animadex / Mooshie 2 / Mooshie 1），加载失败时显示占位不影响复制 tag</div>
+<div id="displaypanel" aria-label="样本显示与复制设置">
+  <div class="display-inner">
+    <div class="row display-row"><span class="lab" id="lab-src">样本显示</span><span id="srcs" role="group" aria-labelledby="lab-src"></span><span class="note">只影响图片，不筛选条目；默认仅 thetacursed，无样本不回退，未选则不显示图</span></div>
+    <div class="row copy-settings-row"><span class="lab" id="lab-copy">复制设置</span><label class="src copy-setting"><input type="checkbox" id="copyesc" checked> 保留 \(\) 转义</label><span class="note">默认保留本地生图语法；关闭后脱转义，仅影响复制</span></div>
+  </div>
+</div>
+<main id="main">
+  <details class="overview" id="overview" open>
+    <summary>提示层总览<span class="note" id="overviewnote">未选层=全部 · 点击层卡片筛选，再点当前层取消</span></summary>
+    <div class="overviewgrid" id="overviewgrid" role="group" aria-label="按提示层单选筛选（未选表示全部；再点当前层可取消）"></div>
+  </details>
+  <div id="out" tabindex="-1" aria-label="条目列表"></div>
+</main>
+<div class="foot">数据：artists.json (schema v0.4) · 本页由 scripts/build_html.py 从主库生成 · 样本图为外部来源的生成探针（固定提示词/场景，非画师原图），不据此合并或改名标签；加载失败时显示占位不影响复制 tag</div>
 <div class="sr-only" id="copylive" aria-live="polite"></div>
 <script>
 const UNITS = __UNITS_JSON__;
@@ -208,11 +248,25 @@ function srcOf(url){
 const LAYER_LABEL = {artist:"画师骨架","T5":"氛围软注入","T6":"IP 硬覆写","T7":"媒介滤镜"};
 const LAYER_ORDER = ["artist","T5","T6","T7"];
 const params = new URLSearchParams(location.search);
+const VALID_SORTS = new Set(["name","volume","unique","random"]);
+const requestedSort = params.get("sort");
+const initialSort = VALID_SORTS.has(requestedSort) ? requestedSort : "name";
+const initialDir = params.get("dir")==="asc"||params.get("dir")==="desc" ? params.get("dir") : (initialSort==="name"?"asc":"desc");
+const seedText = params.get("seed");
+const parsedSeed = seedText!==null&&/^-?\d+$/.test(seedText) ? Number(seedText) : 1;
+const sourceIds = META.sources.map(s=>s.id);
+const requestedSources = params.has("sources") ? (params.get("sources")||"").split(",").filter(Boolean) : [META.default_source||"thetacursed"];
+// Single-select layer state. The plural alias and old comma-separated links are
+// accepted for compatibility; the first valid layer is used. Empty means all.
+const requestedLayer = params.has("layers") ? params.get("layers") : params.get("layer");
+const initialLayer = (requestedLayer||"").split(",").find(x=>LAYER_ORDER.includes(x))||"";
 const S = {
-  layer: params.get("layer")||"",
+  layer: initialLayer,
+  sort: initialSort, dir: initialSort==="random"?"desc":initialDir,
+  seed: Number.isSafeInteger(parsedSeed) ? parsedSeed : 1,
   medium:new Set((params.get("medium")||"").split(",").filter(Boolean)), tone:new Set((params.get("tone")||"").split(",").filter(Boolean)),
   head:new Set((params.get("head")||"").split("," ).filter(Boolean)),
-  q: norm(params.get("q")||""), sources:new Set([META.default_source||"thetacursed"])
+  q: norm(params.get("q")||""), sources:new Set(requestedSources.filter(id=>sourceIds.includes(id)))
 };
 if(params.get("q")) document.getElementById("q").value = params.get("q");
 S.qTokens = S.q ? S.q.split(" ") : [];
@@ -222,8 +276,16 @@ function syncURL(){
   if(S.head.size)p.set("head",[...S.head].join(","));
   if(S.medium.size)p.set("medium",[...S.medium].join(","));
   if(S.tone.size)p.set("tone",[...S.tone].join(","));
+  if(S.sort!=="name")p.set("sort",S.sort);
+  const defaultDir=S.sort==="name"?"asc":"desc";
+  if(S.sort!=="random"&&S.dir!==defaultDir)p.set("dir",S.dir);
+  if(S.sort==="random")p.set("seed",String(S.seed));
+  const selectedSources=sourceIds.filter(id=>S.sources.has(id));
+  const defaultSource=META.default_source||"thetacursed";
+  if(selectedSources.length!==1||selectedSources[0]!==defaultSource)p.set("sources",selectedSources.join(","));
   const raw=document.getElementById("q").value.trim(); if(raw)p.set("q",raw);
-  history.replaceState(null,"","?"+p.toString());
+  const query=p.toString();
+  history.replaceState(null,"",location.pathname+(query?"?"+query:"")+location.hash);
 }
 // Fuzzy search (2026-12-28): tokenized AND over a per-unit haystack covering
 // tag/name_zh/fingerprint/usage_notes/aliases/ip display/dimension values/
@@ -241,6 +303,15 @@ function hayOf(u){
 }
 function qMatch(u){
   return S.qTokens.every(t=>u._hay.includes(t)||(t.length>=3&&u._compacts.some(c=>subseq(t,c))));
+}
+function resetFilters(){
+  const y=window.scrollY;
+  S.layer="";
+  S.medium.clear(); S.tone.clear(); S.head.clear();
+  setQ("");
+  const q=document.getElementById("q"); if(q)q.value="";
+  render();
+  requestAnimationFrame(()=>window.scrollTo(0,y));
 }
 function imgsHtml(u){
   if(u.prompt_layer!=="artist") return ""; // 风格三层（T5/T6/T7）为纯文本词条，明确不放图（2026-12-28 维护者裁决）
@@ -269,13 +340,37 @@ function cardHtml(u){
     +'</div>'
     +imgsHtml(u)
     +'<div class="cbody">'
-    +(u.style_fingerprint_zh?'<div class="fp"><span class="lab2">风格指纹 · </span>'+esc(u.style_fingerprint_zh)+'</div>':(u.prompt_layer==="T6"?"":'<div class="fp"><span class="lab2">（暂无描述）</span></div>'))
+    +(u.style_fingerprint_zh?'<div class="fp"><span class="sr-only">风格指纹： </span>'+esc(u.style_fingerprint_zh)+'</div>':(u.prompt_layer==="T6"?"":'<div class="fp"><span class="lab2">（暂无描述）</span></div>'))
     +(u.prompt_pack&&u.prompt_pack!==u.tag?'<div class="fp"><span class="lab2">词组包 · </span>'+esc(u.prompt_pack)+'</div>':"")
     +(u.combo_rules?'<div class="combo">组合 · '+esc(u.combo_rules)+'</div>':"")
     +'</div>'
     +(dims?'<div class="dims">'+dims+'</div>':"")
     +'<div class="cp"><button type="button" class="primary" data-tag="'+esc(u.tag)+'" onclick="copyTag(this.dataset.tag,this)">复制 tag</button>'+(u.prompt_pack&&u.prompt_pack!==u.tag?'<button type="button" class="ghost" data-pack="'+esc(u.prompt_pack)+'" onclick="copyTag(this.dataset.pack,this)">复制完整词组</button>':"")+'</div>'
     +'</article>';
+}
+function tagCompare(a,b){ return a.tag.localeCompare(b.tag); }
+function metricCompare(a,b,key){
+  const av=Number.isFinite(a[key])?a[key]:null, bv=Number.isFinite(b[key])?b[key]:null;
+  // Missing values never move to the front when direction is reversed.
+  if(av===null&&bv===null)return tagCompare(a,b);
+  if(av===null)return 1;
+  if(bv===null)return -1;
+  if(av===bv)return tagCompare(a,b);
+  return (av-bv)*(S.dir==="asc"?1:-1);
+}
+function randomRank(u){
+  // FNV-1a + a fixed finalizer: tag + seed, never the filtered list position.
+  const text=String(S.seed)+"\u0000"+u.tag;
+  let h=2166136261;
+  for(let i=0;i<text.length;i++){ h^=text.charCodeAt(i); h=Math.imul(h,16777619); }
+  h^=h>>>16; h=Math.imul(h,2246822507); h^=h>>>13; h=Math.imul(h,3266489909); h^=h>>>16;
+  return h>>>0;
+}
+function unitCompare(a,b){
+  if(S.sort==="name"){ const c=tagCompare(a,b); return S.dir==="asc"?c:-c; }
+  if(S.sort==="volume")return metricCompare(a,b,"volume_raw");
+  if(S.sort==="unique")return metricCompare(a,b,"uniqueness_raw");
+  const c=randomRank(a)-randomRank(b); return c||tagCompare(a,b);
 }
 function render(){
   const list = UNITS.filter(u=>{
@@ -287,7 +382,7 @@ function render(){
     return true;
   }).sort((a,b)=>{
     const la=LAYER_ORDER.indexOf(a.prompt_layer), lb=LAYER_ORDER.indexOf(b.prompt_layer);
-    return la-lb || a.tag.localeCompare(b.tag);
+    return la-lb || unitCompare(a,b);
   });
   document.getElementById("n").textContent = "显示 "+list.length+" / "+UNITS.length;
   let h="", cur=null;
@@ -301,7 +396,9 @@ function render(){
     h+=cardHtml(u);
   }
   if(cur!==null) h+="</div>";
-  document.getElementById("out").innerHTML = h || '<div class="empty"><p>没有匹配的条目</p><div class="hint">试试减少筛选词，或清除过滤查看全部 '+UNITS.length+' 个条目。</div><button type="button" class="clearbtn" style="margin-left:0" onclick="location.search=\'\'">清除过滤</button></div>';
+  document.getElementById("out").innerHTML = h || '<div class="empty"><p>没有匹配的条目</p><div class="hint">试试减少筛选词，或清除筛选查看全部 '+UNITS.length+' 个条目。</div><button type="button" class="clearbtn" style="margin-left:0" onclick="resetFilters()">清除筛选</button></div>';
+  refreshOverview();
+  refreshChips();
   updateFilterBadge();
   syncURL();
 }
@@ -343,19 +440,21 @@ function zoomImg(src,fromBtn){
   ov.onkeydown=e=>{ if(e.key==="Escape") close(); };
   closeBtn.focus();
 }
-function tabs(id,values,get,set){
-  const el=document.getElementById(id);
-  values.forEach(v=>{
-    const b=document.createElement("button"); b.className="tab"+(get()===v[0]?" on":""); b.textContent=v[1];
-    b.onclick=()=>{ set(v[0]); el.querySelectorAll(".tab").forEach(x=>x.classList.remove("on")); b.classList.add("on"); render(); };
-    el.appendChild(b);
+function openOverview(){ const el=document.getElementById("overview"); if(el)el.open=true; }
+function refreshOverview(){
+  document.querySelectorAll(".layercard").forEach(b=>{
+    const on=b.dataset.layer===S.layer;
+    b.classList.toggle("on",on); b.setAttribute("aria-pressed",on?"true":"false");
   });
+  const note=document.getElementById("overviewnote");
+  if(note) note.textContent=S.layer ? "当前层："+(LAYER_LABEL[S.layer]||S.layer)+" · 再点当前层取消，或选其他层" : "未选层=全部 · 点击层卡片筛选，再点当前层取消";
 }
 function chipsHead(){
   const el=document.getElementById("d-head");
   (META.head_vocab||[]).forEach(v=>{
     const b=document.createElement("button");
     b.className="chip"+(S.head.has(v)?" on":"");
+    b.dataset.value=v;
     b.setAttribute("aria-pressed", S.head.has(v)?"true":"false");
     b.innerHTML=esc(v)+'<span class="n">'+(META.head_counts[v]||0)+'</span>';
     b.onclick=()=>{ S.head.has(v)?S.head.delete(v):S.head.add(v); b.classList.toggle("on"); b.setAttribute("aria-pressed", b.classList.contains("on")?"true":"false"); render(); };
@@ -366,10 +465,20 @@ function chips(id,axis){
   const el=document.getElementById(id);
   META.dimensions[axis].forEach(v=>{
     const b=document.createElement("button"); b.className="chip"+(S[axis].has(v)?" on":"");
+    b.dataset.value=v;
     b.setAttribute("aria-pressed", S[axis].has(v)?"true":"false");
     b.innerHTML=esc(v)+'<span class="n">'+(META.dimension_counts[axis][v]||0)+'</span>';
     b.onclick=()=>{ S[axis].has(v)?S[axis].delete(v):S[axis].add(v); b.classList.toggle("on"); b.setAttribute("aria-pressed", b.classList.contains("on")?"true":"false"); render(); };
     el.appendChild(b);
+  });
+}
+function refreshChips(){
+  [["medium","d-medium"],["tone","d-tone"],["head","d-head"]].forEach(([axis,id])=>{
+    document.querySelectorAll("#"+id+" .chip").forEach(b=>{
+      const on=S[axis].has(b.dataset.value);
+      b.classList.toggle("on",on);
+      b.setAttribute("aria-pressed",on?"true":"false");
+    });
   });
 }
 const THEME_ICONS={
@@ -408,13 +517,35 @@ function setPanel(open){
   if(!panel||!tog) return;
   panel.hidden=!open; tog.setAttribute("aria-expanded", open?"true":"false"); padScroll();
 }
+function updateSortControls(){
+  const select=document.getElementById("sortby"), dir=document.getElementById("sortdir"), shuffle=document.getElementById("shuffle"), note=document.getElementById("sortnote");
+  if(!select||!dir||!shuffle||!note)return;
+  select.value=S.sort; dir.hidden=S.sort==="random"; shuffle.hidden=S.sort!=="random";
+  dir.textContent=S.dir==="asc"?"升序":"降序";
+  dir.setAttribute("aria-label",S.dir==="asc"?"切换为降序":"切换为升序");
+  note.textContent=S.sort==="volume"?"Theta 快照帖数 post_count，非实际训练帖数 · 缺失值在后":S.sort==="unique"?"上游 Unique · 缺失值在后":S.sort==="random"?"tag + seed 确定 · 仅在当前可见层内排序":"仅在当前可见层内排序";
+}
 (function init(){
   UNITS.forEach(hayOf);
   document.getElementById("stats").innerHTML =
     '<span>核心单元 <b>'+UNITS.length+'</b></span><span>画师 <b>'+UNITS.filter(u=>u.type==="artist").length+'</b></span><span>风格 <b>'+UNITS.filter(u=>u.type==="style").length+'</b></span>';
   applyTheme(themePref);
   document.getElementById("themetoggle").onclick=cycleTheme;
-  tabs("layers",[["","全部层"],["artist","画师骨架"],["T5","氛围软注入"],["T6","IP 硬覆写"],["T7","媒介滤镜"]],()=>S.layer,v=>S.layer=v);
+  if(S.layer||S.q||S.medium.size||S.tone.size||S.head.size)openOverview();
+  const layerCards=[["artist","画师骨架","主要风格来源"],["T5","氛围软注入","软风格词"],["T6","IP 硬覆写","IP/版权风险"],["T7","媒介滤镜","画法/质感修饰"]];
+  const overviewGrid=document.getElementById("overviewgrid");
+  layerCards.forEach(([value,label,description])=>{
+    const b=document.createElement("button"); b.type="button"; b.className="layercard"; b.dataset.layer=value;
+    b.innerHTML='<span class="layercard-name">'+esc(label)+'</span><b>'+UNITS.filter(u=>u.prompt_layer===value).length+'</b><small>'+esc(description)+'</small>';
+    b.setAttribute("aria-pressed","false");
+    b.onclick=()=>{ S.layer=S.layer===value?"":value; render(); };
+    overviewGrid.appendChild(b);
+  });
+  const sortSelect=document.getElementById("sortby");
+  sortSelect.addEventListener("change",e=>{ S.sort=e.target.value; S.dir=S.sort==="name"?"asc":"desc"; updateSortControls(); render(); });
+  document.getElementById("sortdir").onclick=()=>{ S.dir=S.dir==="asc"?"desc":"asc"; updateSortControls(); render(); };
+  document.getElementById("shuffle").onclick=()=>{ S.seed=(S.seed+1)>>>0; updateSortControls(); render(); };
+  updateSortControls();
   chips("d-medium","medium"); chips("d-tone","tone"); chipsHead();
   setPanel(!!(S.medium.size||S.tone.size||S.head.size) || window.matchMedia("(min-width:1024px)").matches);
   document.getElementById("filtertoggle").onclick=()=>setPanel(document.getElementById("filterpanel").hidden); /* subject: no filter panel by design (2026-12-28: completion closed; data kept on cards + searchable) */
@@ -427,8 +558,8 @@ function setPanel(open){
     });
     srcEl.appendChild(lab);
   });
-  document.getElementById("q").addEventListener("input",e=>{ setQ(e.target.value); render(); });
-  document.getElementById("clear").onclick=()=>{ location.search=""; };
+  document.getElementById("q").addEventListener("input",e=>{ if(e.target.value.trim())openOverview(); setQ(e.target.value); render(); });
+  document.getElementById("clear").onclick=resetFilters;
   document.addEventListener("keydown",e=>{
     const tag=(e.target.tagName||"").toLowerCase();
     if(e.key==="/"&&tag!=="input"&&tag!=="textarea"){ e.preventDefault(); document.getElementById("q").focus(); }

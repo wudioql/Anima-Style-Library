@@ -22,11 +22,11 @@
     }
   },
   "files": {
-    "artists.json": "18f7c594a5d9ad778854b805fcddaff258a44ef05eed4fb9947b480e31177436",
-    "anima_style_library.html": "aa32322e60724d7c9c5c0d378f009df5c30aade0375a548dd566b5d394fdc5a7",
+    "artists.json": "8c958233eeebe109707c9e6f644430997630dc017e22b08634e692fdc89f816a",
+    "anima_style_library.html": "675ced5bef734b9fefd4f6c282329b7558eaa9e64482330ac8587373d9268eb5",
     "docs/dimension_coverage.md": "e505dd647410394e3c1f39fbdb87311096f5381ccdd1167e1640f22eaf6290c1",
     "data/deferred_candidates_archive.json": "7d56de738b13e88fe64863652a3dc8f14292a467ffe2819d85d9ac330f60ca6c",
-    "data/tier_manual_overrides.json": "e4e4895c4c2a1cd3519c3dded764169c20250141a81755ae388e434c5f1d5f18",
-    "data/head_marks.json": "65096770a107571f524c53dc014f77681400b99a0975d287c45bfedf9df8799c"
+    "data/tier_manual_overrides.json": "6047a6139dc8f11969473e1a827c115389cea99dee1373c54247a90a2f08f1da",
+    "data/head_marks.json": "618ccf72cce71177dee845af99663cab9fb5245e955e434bf42546d6789e0ab3"
   }
 }

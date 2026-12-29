@@ -9,7 +9,7 @@ __pycache__/
 .workbuddy/
 .trae/
 
-# process dirs are local-only since 2026-12-28 cleanup (see handoff)
+# Local-only process dirs; do not commit cache, backup, or audit output.
 /backups/
 /audit-out/
 /history/

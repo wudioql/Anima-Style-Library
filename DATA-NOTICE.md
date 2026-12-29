@@ -11,8 +11,8 @@
   仅作引用链接；页面加载失败时显示占位。
 - `data/deferred_candidates_archive.json` 为本仓审计记录，随代码授权
   （其余历史迁移 payload 已移出版本库，见 docs/handoff.md）。
-- 原始上游倾泻（mooshie_animadex/thetacursed 全量 dump）存于本仓 `raw-archive/` 目录，
-  清单与校验和见 `data/RAW_ARCHIVE_MANIFEST.json`；其权利归属不变。
+- 原始上游倾泻（mooshie/animadex/thetacursed 全量 dump 及历史捕获）存于本仓 `raw-archive/` 目录，
+  唯一清单与校验和见 `raw-archive/MANIFEST.json`；其权利归属不变，且不构成当前主库或实际训练计数的证据。
 
 如权利方要求移除某条目，请通过 GitHub Issue 说明条目 tag，本仓将从主库
 与派生文件中删除并重建。
