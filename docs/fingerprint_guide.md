@@ -1,7 +1,7 @@
 # 数据、指纹、tier 与来源规范
 
-> 状态：2026-12-29 当前有效，主库 schema **v0.4**。本文件描述现行规则，不代表已批准的未来工作。
-> **计数口径：** `volume_raw` 来自 Theta 快照的 `post_count`，界面称“Theta 快照帖数”；它不是官方确认或已验证的实际训练帖数。`uniqueness_raw` 来自 Theta 快照的 `uniqueness_score`。不同来源、快照的计数不得混算或互相覆盖。
+> 状态：2026-12-30 当前有效，主库 schema **v0.4**。本文件描述现行规则，不代表已批准的未来工作。
+> **计数口径：** `volume_raw` 来自 Theta 快照的 `post_count`，界面称“Theta 快照帖数”；它不是官方确认或已验证的实际训练帖数。`uniqueness_raw` 来自 Theta 快照的 `uniqueness_score`，即 ThetaCursed 用 CLIP 嵌入 + KNN 计算的**风格独特性**分数（发现冷门但风格突出的画师），不是帖数或质量分。不同来源、快照的计数不得混算或互相覆盖。
 
 ## 1. 第一性原理与三轴分工
 
@@ -35,7 +35,9 @@
 
 人工 uplift 只升不降，集中在 `data/tier_manual_overrides.json`（当前 24 条，每条必须有 reason）。校验器按“公式 + override”复算存储值，并拒绝过期或不符合只升不降规则的 override。当前 artist 分布为 **T0 36 / T1 96 / T2 331 / T3 161**；style 单元无 `tier` 字段。
 
-`quality_thresholds` 与 `*_raw` 保留在主库供核对，但质量角标已删除，前端不运行时派生 Theta 快照帖数/独特性角标。tier 不设筛选轴，界面仅显示 T0/T1 小角标。
+`quality_thresholds` 与 `*_raw` 保留在主库供核对，但质量分档角标已删除，前端不运行时派生质量档（low/mid/high）。tier 不设筛选轴，界面仅显示 T0/T1 小角标。
+
+**排序指标轻量标注（2026-12-30）：** 排序为「Theta 快照帖数」或「上游 Unique」时，`cardHtml()` 在 `card.chead` 末尾追加 `span.mval`，只显示**当前排序键**的原值：`volume_raw` 千分位整数、`uniqueness_raw` 原精度小数。其余排序（名称/随机）不渲染该元素，提示词条层结构性无 Theta 快照指标、留空。缺失值显式渲染为 `—`（`.mval.miss`），不得用 0 或留空冒充；`title` 悬停给字段名。含义只在 `#sortnote` 图例里声明一次（来源、非官方/非质量、`—` 含义、缺失排最后），卡片不重复单位与字段名。不新增排序键、不新增角标、不参与 tier 计算，`docs/` 与主库字段口径不变。
 
 ## 4. 指纹形式规范（F 等级）
 
@@ -71,6 +73,8 @@ F 等级只按现有文本形式派生，不新增字段；它不是维度覆盖
 | ThetaCursed | `raw-archive/data/thetacursed_data.js`，42,509 行 | `post_count` / `uniqueness_score`；最低 `post_count=45` |
 | Mooshie | `raw-archive/data/mooshie_all.json` 等，42,197 行 | `postCount`；manifest `generatedAt=2026-06-16T06:23:52.660127+00:00` |
 | Animadex | `raw-archive/data/animadex_artists.json`，15,879 行 / 442 pages | `count`；本地 `fetchedAt=2026-12-27`，没有独立公开的 `uniqueness_score` |
+
+`uniqueness_score` 是 ThetaCursed 基于 CLIP 嵌入 + KNN 的风格独特性排名（Uniqueness Rank），用于在全球热门/收藏之外发现风格辨识度高的画师；它不是帖数、不是质量分，也不证明训练证据。Animadex 没有对应的独立 `uniqueness_score`。
 
 比较计数时必须同时写明：**来源、booru、快照、精确 tag、计数字段、inclusion/filter 规则和 alias 解析**。Mooshie 与 BetaDoggo 的 42,197 行及计数一致，只支持“索引一致/同源或派生关系相容”，不能证明 Anima 官方训练计数来自 Mooshie。来源键相匹配只作诊断，不替代身份裁决；`criin` / `criin_(659503)`、`oyari_ashito` / `ooyari_ashito` 等仍需个案裁决。
 

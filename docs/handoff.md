@@ -1,4 +1,4 @@
-# 交接文档 — 2026-12-29
+# 交接文档 — 2026-12-30
 
 > 克隆仓库后只使用仓库内文件，无需其他本地材料。当前事实以 `artists.json` 和 `manifest.json` 为准；历史过程记录不作为现役任务输入。
 
@@ -22,7 +22,7 @@
 
 ## 2. 仓库结构
 
-- 根目录：`artists.json` 是权威主库；`anima_style_library.html`、`docs/dimension_coverage.md`、`manifest.json` 由主库派生。
+- 根目录：`artists.json` 是权威主库；`anima_style_library.html`、`docs/dimension_coverage.md`、`manifest.json` 由主库派生。`favicon.svg` 是页签图标的唯一可编辑源文件，生成页以 data URI 内嵌同一图形；PNG/ICO 衍生物不入库。
 - `data/`：三份现役数据——deferred 归档、tier overrides、head marks。
 - `scripts/`：模板、构建、语义校验和单 URL 检查。
 - `tests/`：Python 回归、可选 Playwright 回归及 `ui-verification-20261229.json`。
@@ -34,6 +34,7 @@
 
 - 默认显示全部 726 个单元；四层总览为单选，再次点击当前层可取消，未选层表示全部。
 - 在当前可见层内排序：名称、**Theta 快照 `post_count`**、上游 Unique、固定种子随机。缺失指标始终在后。
+- 按体积/独特性排序时，卡片末尾轻量显示当前排序键原值（`volume_raw` 千分位、`uniqueness_raw` 原精度），缺失显式为 `—`，提示词条层留空；默认排序与卡片其余状态不变。口径与 `—` 含义只在 `#sortnote` 图例声明一次。
 - 内容筛选为层、medium、tone、head 和搜索；subject 数据保留并可搜索，但不恢复 subject 筛选或补全队列。
 - “样本显示”和“复制设置”独立于内容筛选面板。清除筛选不刷新页面，重置层/medium/tone/head/search，保留排序、样本显示（含来源）和复制设置；主按钮和空状态按钮共用 `resetFilters()`。
 - 层、内容筛选、搜索、排序/方向/seed 和来源同步 URL；兼容旧单层/多层/逗号分隔链接，`sources=` 表示空来源。来源深链不强开移动端内容筛选面板。
@@ -44,7 +45,7 @@
 
 “三源”指 **ThetaCursed、Mooshie、Animadex**；Mooshie 1/2 是同站两个图片通道。
 
-- Theta 的 `volume_raw` 来自快照 `post_count`，界面称“Theta 快照帖数”；Mooshie 使用 `postCount`，Animadex 使用 `count`。
+- Theta 的 `volume_raw` 来自快照 `post_count`，界面称“Theta 快照帖数”；`uniqueness_raw` 来自快照 `uniqueness_score`，是 CLIP 嵌入 + KNN 的风格独特性分数（不是帖数或质量分）。Mooshie 使用 `postCount`，Animadex 使用 `count`。
 - 不得混算不同来源/快照的计数，也不得把索引计数描述为已验证的实际训练帖数。
 - 官方 Anima 模型卡只支持 **2025 年 9 月（月份）**的 anime 数据知识截止，不公开精确日或 per-tag 实际训练计数。
 - 样图是固定提示词/场景的生成探针；文字乱码、缺失或视觉相似不能作为身份判定、合并、提升或改名依据。
@@ -65,7 +66,7 @@ python3 -m unittest discover -s tests -v
 python3 scripts/validate_library.py --rebuild
 ```
 
-当前结果：语义/派生/manifest 校验通过，Python **39/39** 通过。可选浏览器回归为 **60/60**，桌面、390px mobile 和 `file://` 均无 JavaScript page error；报告见 [`../tests/ui-verification-20261229.json`](../tests/ui-verification-20261229.json)。浏览器测试会中断外部图片/字体请求，不验证 CDN 可用性。
+当前结果：语义/派生/manifest 校验通过，Python **39/39** 通过。可选浏览器回归为 **69/69**（含排序指标轻量标注断言），桌面、390px mobile 和 `file://` 均无 JavaScript page error；报告见 [`../tests/ui-verification-20261229.json`](../tests/ui-verification-20261229.json)。浏览器测试会中断外部图片/字体请求，不验证 CDN 可用性。
 
 可选浏览器命令：
 

@@ -147,12 +147,17 @@ def main():
         check("volume_desc_first", volume_tags[0] == expected_max, {"actual": volume_tags[0], "expected": expected_max})
         check("volume_missing_last", volume_tags[-1] in missing_volume, volume_tags[-1])
         check("volume_url", query(page).get("sort") == ["volume"])
+        check("volume_metric_badges_shown", page.locator("article.card .mval").count() == len(missing_volume) + len({u["tag"] for u in artists if isinstance(u.get("volume_raw"), (int, float)) and u["prompt_layer"] == "artist"}))
+        check("volume_metric_first_value", page.locator("article.card .mval").first.text_content().replace(",", "") == str(max(u["volume_raw"] for u in artists if isinstance(u.get("volume_raw"), (int, float)) and u["prompt_layer"] == "artist")))
+        check("volume_missing_marker_is_dash", all(b.text_content() == "—" for b in page.locator("article.card .mval.miss").all()))
+        check("volume_legend_states_source", "Theta 快照 post_count（非实际训练帖数）" in page.locator("#sortnote").text_content())
         page.locator("#sortdir").click()
         page.wait_for_timeout(80)
         expected_min = min((u for u in artists if isinstance(u.get("volume_raw"), (int, float))), key=lambda u: u["volume_raw"])["tag"]
         check("volume_asc_first", tags()[0] == expected_min, {"actual": tags()[0], "expected": expected_min})
         check("volume_asc_missing_last", tags()[-1] in missing_volume, tags()[-1])
         check("volume_asc_url", query(page).get("dir") == ["asc"])
+        check("volume_asc_first_value", page.locator("article.card .mval").first.text_content().replace(",", "") == str(min(u["volume_raw"] for u in artists if isinstance(u.get("volume_raw"), (int, float)) and u["prompt_layer"] == "artist")))
 
         go("?layer=artist")
         page.locator("#sortby").select_option("unique")
@@ -162,6 +167,13 @@ def main():
         missing_unique = {u["tag"] for u in artists if not isinstance(u.get("uniqueness_raw"), (int, float))}
         check("unique_desc_first", unique_tags[0] == expected_unique, {"actual": unique_tags[0], "expected": expected_unique})
         check("unique_missing_last", unique_tags[-1] in missing_unique, unique_tags[-1])
+        check("unique_metric_first_value", page.locator("article.card .mval").first.text_content() == str(max(u["uniqueness_raw"] for u in artists if isinstance(u.get("uniqueness_raw"), (int, float)) and u["prompt_layer"] == "artist")))
+        check("unique_legend_states_source", "CLIP+KNN 风格独特性，非帖数/质量" in page.locator("#sortnote").text_content())
+
+        go("?layer=artist&sort=name")
+        check("name_sort_hides_metric_badges", page.locator("article.card .mval").count() == 0)
+        go("?layer=T6&sort=volume")
+        check("style_layer_leaves_metric_empty", page.locator("article.card .mval").count() == 0)
 
         go()
         page.locator("#sortby").select_option("random")

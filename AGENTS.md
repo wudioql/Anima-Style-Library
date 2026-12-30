@@ -17,6 +17,7 @@
 
 - `artists.json`：权威主库。`core_units` 为当前核心数据；`deferred_archive` 指向 `data/deferred_candidates_archive.json`。
 - `anima_style_library.html`、`docs/dimension_coverage.md`、`manifest.json`：由主库派生，不手工维护；`--rebuild` 同步。
+- `favicon.svg`：页签图标的唯一可编辑源文件；模板把同一图形以 data URI 内嵌，生成页保持单文件自包含。PNG/ICO 等位图衍生物不入库（Pages 只部署单个 HTML，外部图标会 404）。
 - `data/`：仅三份现役数据——`deferred_candidates_archive.json`（897 条）、`tier_manual_overrides.json`（24 条人工 uplift）、`head_marks.json`（头部轻标注及 reason）。三份均在主 manifest 哈希内。
 - `scripts/`：`build_html.py`、`validate_library.py`、`template.html`、`check_url_liveness.py`。不要恢复已冻结的一次性脚本。
 - `tests/`：`test_library.py` 为默认 Python 回归；`browser_smoke.py` 为可选 Playwright 回归；`ui-verification-20261229.json` 是最近一次 UI 验证结果。
@@ -60,6 +61,7 @@ ANIMA_CHROMIUM_EXECUTABLE=/path/to/chrome-headless-shell \
 - `prompt_layer` 是分类主轴；artist 为 `artist`，style 为 `T5/T6/T7`。style 不得有 `tier` 字段。
 - `tier` 仅 artist 的用途等级：公式使用 Theta 快照 `volume_raw` / `post_count` 与 `uniqueness_raw`，人工 uplift 只升不降，见 `data/tier_manual_overrides.json` 和 `docs/fingerprint_guide.md`。
 - **`volume_raw` 必须始终表述为 Theta 快照 `post_count`（界面“Theta 快照帖数”），不得写成官方或已验证的实际训练计数。** 不同来源的 `post_count` / `postCount` / `count` 不能混算。
+- `uniqueness_raw` 必须表述为 Theta 快照 `uniqueness_score`，即 ThetaCursed 用 CLIP 嵌入 + KNN 计算的**风格独特性**分数；不得写成帖数、热度或质量分。卡片轻量标注只显示当前排序键原值，缺失为 `—`（非 0），单位与定义只在 `#sortnote` 图例声明。
 - alias 只能作为显式本地搜索规范化决策；校验器禁止自指、重复和跨单元 alias，alias 不授权合并计数、替换样图或改写上游快照。
 - `medium/tone/subject` 缺失值不推断。详细指纹生产、subject 补全、tag/WD14 自动写入和 API 起草通道均已停用。
 - 头部轻标注由 `data/head_marks.json` 手工维护，每条必须有 reason；不恢复旧公式派生。
@@ -69,6 +71,7 @@ ANIMA_CHROMIUM_EXECUTABLE=/path/to/chrome-headless-shell \
 
 - 默认全量显示，四层总览为单选；点击当前层可取消，未选=全部。
 - 排序在当前可见层内：名称 / Theta 快照 `post_count` / 上游 Unique / 固定种子随机；缺失值始终在后。
+- 排序为「Theta 快照帖数」或「上游 Unique」时，卡片末尾轻量显示当前排序键原值（`span.mval`，缺失为 `—`）；只显示当前键、不常显、不参与 tier，含义由 `#sortnote` 图例统一声明，不得在卡片上重复单位或字段名。
 - 内容筛选为层、medium、tone、head 和 search；subject 不在筛选面板。
 - “样本显示”和“复制设置”独立于“筛选”面板。清除筛选调用同一个原地 `resetFilters()`，不刷新页面，重置层/medium/tone/head/search，保留排序、样本显示/来源和复制设置；主按钮与空状态按钮复用它。
 - URL 保留层、内容筛选、搜索、排序/方向/seed 和来源状态；兼容旧层链接，`sources=` 表示空来源。来源深链不强开移动端内容筛选面板。

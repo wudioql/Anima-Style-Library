@@ -7,9 +7,8 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#EAE7DE">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131110">
 <title>Anima Style Library</title>
-<!-- 魂火透明版 favicon：朱砂外焰/暖白内焰/墨色眼睛，透明底深浅通吃（源文件 favicon.svg）；内嵌保证生成页单文件自带 -->
+<!-- 魂火透明版 favicon（源文件 favicon.svg）：以 data URI 内嵌，生成页单文件自包含，不引外部图标文件 -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cg%20transform%3D%22translate%2832.0%2032.2%29%20scale%281.127%29%20translate%28-32.3%20-30.5%29%22%3E%3Cpath%20fill%3D%22%23BE3E24%22%20d%3D%22M40%205%20C46%2015%2053%2024%2053%2036%20C53%2047%2045%2054.5%2038%2054.5%20C35.8%2054.5%2033.8%2050.5%2031.5%2054.5%20C29.2%2058.5%2025.5%2053.5%2021%2052%20C14.5%2049.5%2011%2042%2012%2033%20C13%2024%2020%2017%2026%2011.5%20C30.5%207.5%2036%205%2040%205%20Z%22%2F%3E%3Cpath%20fill%3D%22%23FFFDF8%22%20d%3D%22M39%2021%20C40.5%2028.5%2045.5%2033%2045.5%2040%20C45.5%2047%2040.5%2051.5%2034.8%2051.5%20C28.5%2051.5%2024%2046.8%2024%2040%20C24%2033.8%2028.2%2028.8%2032%2024.8%20C33%2028.2%2034.2%2030.2%2036.2%2031.2%20C35.4%2027.4%2036.6%2023.6%2039%2021%20Z%22%2F%3E%3Ccircle%20cx%3D%2231%22%20cy%3D%2242.5%22%20r%3D%222.6%22%20fill%3D%22%23211D18%22%2F%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%2242.5%22%20r%3D%222.6%22%20fill%3D%22%23211D18%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
@@ -119,6 +118,8 @@
   .bdg.h-top{background:var(--accent);color:var(--accent-fg)}
   .bdg.h-vers{background:var(--vers-bg);color:var(--vers-fg)}
   .bdg.h-ip{background:var(--ip-bg);color:var(--ip-fg)}
+  .mval{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:auto}
+  .mval.miss{opacity:.6}
   .cbody{padding:2px 16px 0}
   .nm{color:var(--ink2);font-size:13px;margin-top:3px}
   .nmname{font-weight:600;color:var(--ink);font-size:14px}
@@ -233,6 +234,7 @@
   </details>
   <div id="out" tabindex="-1" aria-label="条目列表"></div>
 </main>
+<!-- 口径：volume_raw = ThetaCursed 快照的 post_count（相对量级线索，非官方/实际训练帖数）；uniqueness_raw = ThetaCursed 用 CLIP 嵌入 + KNN 算出的风格独特性分数（找冷门但风格突出的画师），与帖数无一一对应关系。排序为体积/独特性时，卡片末尾轻量显示当前排序键的原值；缺失显式记为 —，不与该字段为 0 混淆；提示词条层结构性没有 Theta 快照指标，留空。 -->
 <div class="foot">数据：artists.json (schema v0.4) · 本页由 scripts/build_html.py 从主库生成 · 样本图为外部来源的生成探针（固定提示词/场景，非画师原图），不据此合并或改名标签；加载失败时显示占位不影响复制 tag</div>
 <div class="sr-only" id="copylive" aria-live="polite"></div>
 <script>
@@ -240,6 +242,16 @@ const UNITS = __UNITS_JSON__;
 const META = __META_JSON__;
 const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect width="100%" height="100%" fill="#A8A294"/><text x="50%" y="52%" font-size="16" fill="#3A382F" text-anchor="middle" font-family="sans-serif">样本图加载失败（外部来源）</text></svg>');
 function esc(s){return (s||"").replace(/[&<>\"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+// 排序指标轻量标注：仅在按体积/独特性排序时出现，且只显示当前排序键的原值。
+// 数字的含义由 #sortnote 图例声明（定义、口径、缺失含义），不在卡片上重复单位与字段名。
+function metricOf(u,key){const v=u[key];return typeof v==="number"&&isFinite(v)?v:null}
+function metricBadge(u){
+  const key = S.sort==="volume" ? "volume_raw" : S.sort==="unique" ? "uniqueness_raw" : null;
+  if(!key) return "";
+  if(u.prompt_layer!=="artist") return "";  // 风格词条层无快照指标，留空
+  const v = metricOf(u,key);
+  return '<span class="mval'+(v===null?" miss":"")+'" title="'+esc(S.sort==="volume"?"Theta 快照 post_count":S.sort==="unique"?"Theta 快照 uniqueness_score":"")+'">'+(v===null?"—":(key==="volume_raw"?v.toLocaleString("en-US"):String(v)))+'</span>';
+}
 function norm(s){return (s||"").toLowerCase().replace(/\\\(/g," ").replace(/\\\)/g," ").replace(/[@_()]+/g," ").replace(/\s+/g," ").trim()}
 function srcOf(url){
   let host=""; try{host=new URL(url,location.href).hostname.toLowerCase()}catch(e){}
@@ -335,7 +347,7 @@ function cardHtml(u){
     +'<span class="bdg layer">'+esc(LAYER_LABEL[u.prompt_layer]||u.prompt_layer)+'</span>'
     +(u.tier==="T0"?'<span class="bdg t0">T0 首选</span>':u.tier==="T1"?'<span class="bdg t1">T1 核心</span>':"")
     +((META.head_marks[u.tag]||[]).map(m=>'<span class="bdg '+({"顶流":"h-top","百搭":"h-vers","IP主美":"h-ip"}[m]||"")+'">'+esc(m)+'</span>').join(""))
-    +(u.images_pending?'<span class="bdg pend">待补图</span>':"")+'</div>'
+    +(u.images_pending?'<span class="bdg pend">待补图</span>':"")+metricBadge(u)+'</div>'
     +'<div class="cbody">'
     +(u.name_zh?'<div class="nm nmname">'+esc(u.name_zh)+'</div>':"")
     +(ip&&u.prompt_layer!=="T6"?'<div class="nm"><span class="k">所属 IP</span>'+esc(ip)+'</div>':"")
@@ -526,7 +538,8 @@ function updateSortControls(){
   select.value=S.sort; dir.hidden=S.sort==="random"; shuffle.hidden=S.sort!=="random";
   dir.textContent=S.dir==="asc"?"升序":"降序";
   dir.setAttribute("aria-label",S.dir==="asc"?"切换为降序":"切换为升序");
-  note.textContent=S.sort==="volume"?"Theta 快照帖数 post_count，非实际训练帖数 · 缺失值在后":S.sort==="unique"?"上游 Unique · 缺失值在后":S.sort==="random"?"tag + seed 确定 · 仅在当前可见层内排序":"仅在当前可见层内排序";
+  // 图例一次声明排序含义与卡片数字口径；卡片本身只显示数字，不重复字段名。
+  note.textContent=S.sort==="volume"?"图例：卡片数字 = Theta 快照 post_count（非实际训练帖数）· — 无快照数据 · 风格层无此指标 · 缺失值排最后":S.sort==="unique"?"图例：卡片数字 = 上游 Unique（Theta 快照 uniqueness_score，CLIP+KNN 风格独特性，非帖数/质量）· — 无快照数据 · 风格层无此指标 · 缺失值排最后":S.sort==="random"?"tag + seed 确定 · 在每个可见提示层内分别排序":"在每个可见提示层内分别排序";
 }
 (function init(){
   UNITS.forEach(hayOf);

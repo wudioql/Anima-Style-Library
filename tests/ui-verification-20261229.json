@@ -119,6 +119,22 @@
       "passed": true,
       "details": null
     },
+    "volume_metric_badges_shown": {
+      "passed": true,
+      "details": null
+    },
+    "volume_metric_first_value": {
+      "passed": true,
+      "details": null
+    },
+    "volume_missing_marker_is_dash": {
+      "passed": true,
+      "details": null
+    },
+    "volume_legend_states_source": {
+      "passed": true,
+      "details": null
+    },
     "volume_asc_first": {
       "passed": true,
       "details": {
@@ -134,6 +150,10 @@
       "passed": true,
       "details": null
     },
+    "volume_asc_first_value": {
+      "passed": true,
+      "details": null
+    },
     "unique_desc_first": {
       "passed": true,
       "details": {
@@ -144,6 +164,22 @@
     "unique_missing_last": {
       "passed": true,
       "details": "@zun \\(artist\\)"
+    },
+    "unique_metric_first_value": {
+      "passed": true,
+      "details": null
+    },
+    "unique_legend_states_source": {
+      "passed": true,
+      "details": null
+    },
+    "name_sort_hides_metric_badges": {
+      "passed": true,
+      "details": null
+    },
+    "style_layer_leaves_metric_empty": {
+      "passed": true,
+      "details": null
     },
     "random_seed_url": {
       "passed": true,
@@ -277,7 +313,7 @@
   },
   "page_errors": [],
   "desktop": {
-    "dom_nodes": 12436,
+    "dom_nodes": 12435,
     "body_scroll_height": 106225
   },
   "mobile": {
@@ -290,9 +326,9 @@
   },
   "file_url": "anima_style_library.html?layer=artist&sort=unique&sources=animadex",
   "file_url_page_errors": [],
-  "html_bytes": 567788,
-  "html_gzip9_bytes": 98903,
-  "html_sha256": "ee907e3fea6a255e2cdea89ddec9aa5efec2f6acff5db2539ebd50bda854d579",
+  "html_bytes": 569554,
+  "html_gzip9_bytes": 99719,
+  "html_sha256": "47af524fa664d965f20332ad5222bc4f865003fa7606f4b57b7e104f3afc959d",
   "artifact": "anima_style_library.html",
-  "checks_passed": 60
+  "checks_passed": 69
 }
