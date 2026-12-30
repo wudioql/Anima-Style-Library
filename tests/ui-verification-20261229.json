@@ -227,7 +227,7 @@
         "viewport": 390,
         "bodyWidth": 390,
         "columns": 2,
-        "firstCardY": 755.078125,
+        "firstCardY": 760.078125,
         "filterHidden": true,
         "page_errors": []
       }
@@ -238,7 +238,7 @@
         "viewport": 390,
         "bodyWidth": 390,
         "columns": 2,
-        "firstCardY": 755.078125,
+        "firstCardY": 760.078125,
         "filterHidden": true,
         "page_errors": []
       }
@@ -249,7 +249,7 @@
         "viewport": 390,
         "bodyWidth": 390,
         "columns": 2,
-        "firstCardY": 755.078125,
+        "firstCardY": 760.078125,
         "filterHidden": true,
         "page_errors": []
       }
@@ -277,22 +277,22 @@
   },
   "page_errors": [],
   "desktop": {
-    "dom_nodes": 12434,
-    "body_scroll_height": 106220
+    "dom_nodes": 12436,
+    "body_scroll_height": 106225
   },
   "mobile": {
     "viewport": 390,
     "bodyWidth": 390,
     "columns": 2,
-    "firstCardY": 755.078125,
+    "firstCardY": 760.078125,
     "filterHidden": true,
     "page_errors": []
   },
   "file_url": "anima_style_library.html?layer=artist&sort=unique&sources=animadex",
   "file_url_page_errors": [],
-  "html_bytes": 566489,
-  "html_gzip9_bytes": 98287,
-  "html_sha256": "675ced5bef734b9fefd4f6c282329b7558eaa9e64482330ac8587373d9268eb5",
+  "html_bytes": 567788,
+  "html_gzip9_bytes": 98903,
+  "html_sha256": "ee907e3fea6a255e2cdea89ddec9aa5efec2f6acff5db2539ebd50bda854d579",
   "artifact": "anima_style_library.html",
   "checks_passed": 60
 }
